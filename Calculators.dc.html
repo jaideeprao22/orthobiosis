@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#061A33;}
+  ::selection{background:rgba(200,162,74,.3);}
+  a{text-decoration:none;}
+  input[type=range]{-webkit-appearance:none;appearance:none;height:6px;border-radius:99px;background:#DCE6EF;outline:none;width:100%;}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:#061A33;border:3px solid #fff;box-shadow:0 2px 8px rgba(6,26,51,.3);cursor:pointer;}
+  input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#061A33;border:3px solid #fff;cursor:pointer;}
+  input[type=number]{width:100%;border:1px solid #DCE6EF;border-radius:10px;padding:11px 13px;font-size:16px;font-family:'IBM Plex Sans',sans-serif;color:#0F172A;outline:none;background:#F8FAFC;}
+  input[type=number]:focus{border-color:#C8A24A;background:#fff;}
+  @media (max-width:820px){
+    [style*="grid-template-columns"]{grid-template-columns:1fr !important;}
+    [style*="display: grid"]{gap:14px !important;}
+    h1{font-size:clamp(28px,7.6vw,42px) !important;line-height:1.1 !important;}
+    h2{font-size:clamp(23px,5.6vw,32px) !important;line-height:1.16 !important;}
+    section{padding-left:18px !important;padding-right:18px !important;}
+    aside{display:none !important;}
+    header nav{flex-wrap:wrap !important;gap:10px !important;padding:10px 14px !important;}
+    header nav > div[style*="flex: 1"]{order:3 !important;flex-basis:100% !important;min-width:100% !important;overflow-x:auto !important;gap:18px !important;margin-left:0 !important;}
+    header nav > div[style*="flex: 1"] > a{white-space:nowrap !important;}
+    [style*="padding: 48px"],[style*="padding: 44px"],[style*="padding: 52px"],[style*="padding: 46px"],[style*="padding: 56px"],[style*="padding: 30px 32px"]{padding:24px !important;}
+  }
+</style>
+</helmet>
+
+<div style="font-family:'IBM Plex Sans',system-ui,sans-serif;background:#F4F8FB;color:#0F172A;overflow-x:hidden;min-height:100vh;">
+  <div style="background:#04101E;color:#9FB3C8;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 20px;">Educational estimates, not diagnostic tools &nbsp;·&nbsp; Consult a qualified clinician for medical decisions</div>
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(6,26,51,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,162,74,.18);">
+    <nav style="max-width:1280px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px;">
+      <a href="Orthobiosis Home.dc.html" style="display:flex;align-items:center;gap:11px;flex:none;">
+        <img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:34px;height:34px;border-radius:9px;object-fit:cover;display:block;flex:none;" />
+        <span style="font-family:'Literata',serif;font-weight:600;font-size:19px;color:#fff;">Orthobiosis</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:24px;margin-left:8px;flex:1;">
+        <a href="Start Here.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Start Here</a>
+        <a href="The 12 Pillars.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Pillars</a>
+        <a href="Knowledge Library.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Library</a>
+        <a href="Tools.dc.html" style="color:var(--accent-soft,#E3C878);font-size:14.5px;font-weight:600;">Tools</a>
+        <a href="About.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">About</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:4px;flex:none;">
+        <sc-for list="{{ clockModes }}" as="m" hint-placeholder-count="4"><button onClick="{{ m.onClick }}" title="{{ m.title }}" style="{{ m.style }}">{{ m.glyph }}</button></sc-for>
+      </div>
+      <a href="Orthobiosis Index.dc.html" style="flex:none;background:var(--accent,#C8A24A);color:#04101E;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;">Index</a>
+    </nav>
+  </header>
+
+  <section style="background:linear-gradient(160deg,var(--hero-a,#0c2a52),var(--hero-b,#061A33) 70%);color:#fff;padding:60px 28px 52px;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse 50% 70% at 85% 10%,var(--glow,rgba(200,162,74,.18)),transparent 70%);"></div>
+    <div style="position:relative;max-width:1080px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft,#E3C878);margin-bottom:14px;">Right-Living Calculators</div>
+      <h1 style="font-family:'Literata',serif;font-weight:600;font-size:44px;line-height:1.08;margin:0 0 12px;">Six quick numbers worth knowing</h1>
+      <p style="font-size:17px;line-height:1.55;color:#B8C7D9;max-width:640px;font-weight:300;margin:0;">Each calculator updates live and ends with a calm interpretation. They are educational estimates for reflection — not diagnoses. For abnormal results or symptoms, see a clinician.</p>
+    </div>
+  </section>
+
+  <section style="padding:40px 28px 90px;">
+    <div style="max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+
+      <!-- BMI -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FDECEC;display:flex;align-items:center;justify-content:center;font-size:20px;">⚖️</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Body Mass Index (BMI)</h2></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Weight (kg)</label><input type="number" value="{{ bmiW }}" onInput="{{ onBmiW }}" /></div>
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Height (cm)</label><input type="number" value="{{ bmiH }}" onInput="{{ onBmiH }}" /></div>
+        </div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ bmiVal }}</div><div style="font-size:12px;color:#94A3B8;margin-top:4px;">kg/m²</div></div>
+          <span style="font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:{{ bmiBg }};color:{{ bmiColor }};text-align:right;">{{ bmiCat }}</span>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">For South Asians, raised-risk thresholds are lower (overweight ≥23, obese ≥25). BMI doesn’t capture fat distribution — pair it with waist-to-height.</div>
+      </div>
+
+      <!-- WAIST TO HEIGHT -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FEF3E2;display:flex;align-items:center;justify-content:center;font-size:20px;">📏</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Waist-to-Height Ratio</h2></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Waist (cm)</label><input type="number" value="{{ wWaist }}" onInput="{{ onWWaist }}" /></div>
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Height (cm)</label><input type="number" value="{{ wHeight }}" onInput="{{ onWHeight }}" /></div>
+        </div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ wthVal }}</div><div style="font-size:12px;color:#94A3B8;margin-top:4px;">ratio · aim &lt; 0.5</div></div>
+          <span style="font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:{{ wthBg }};color:{{ wthColor }};text-align:right;">{{ wthCat }}</span>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">Keeping your waist under half your height is a simple guide to lower central-fat risk — often more informative than BMI alone.</div>
+      </div>
+
+      <!-- PROTEIN -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#E6F6EE;display:flex;align-items:center;justify-content:center;font-size:20px;">💪</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Daily Protein Estimate</h2></div>
+        <div style="margin-bottom:14px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Weight (kg)</label><input type="number" value="{{ protW }}" onInput="{{ onProtW }}" /></div>
+        <div style="margin-bottom:18px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:8px;">Activity / goal</label><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;"><sc-for list="{{ protOpts }}" as="o" hint-placeholder-count="3"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ protLo }}–{{ protHi }}<span style="font-size:16px;color:#94A3B8;"> g/day</span></div>
+          <div style="font-size:12.5px;color:#64748B;margin-top:8px;">{{ protNote }}</div>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">Most people meet this from everyday foods — dal, curd, eggs, soya, fish. Kidney disease or pregnancy need an individualised target.</div>
+      </div>
+
+      <!-- WATER -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#EAF2F8;display:flex;align-items:center;justify-content:center;font-size:20px;">💧</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Daily Water Estimate</h2></div>
+        <div style="margin-bottom:14px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Weight (kg)</label><input type="number" value="{{ watW }}" onInput="{{ onWatW }}" /></div>
+        <div style="margin-bottom:18px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:8px;">Activity &amp; climate</label><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;"><sc-for list="{{ watOpts }}" as="o" hint-placeholder-count="3"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ watLo }}–{{ watHi }}<span style="font-size:16px;color:#94A3B8;"> L/day</span></div>
+          <div style="font-size:12.5px;color:#64748B;margin-top:8px;">≈ {{ watGlasses }} glasses — total fluid, including from food &amp; other drinks.</div>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">A rough guide only. Thirst and pale-yellow urine are good everyday signals. Heart or kidney conditions may need fluid limits.</div>
+      </div>
+
+      <!-- SLEEP DEBT -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#EDEAF8;display:flex;align-items:center;justify-content:center;font-size:20px;">😴</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Weekly Sleep Debt</h2></div>
+        <div style="margin-bottom:16px;"><div style="display:flex;justify-content:space-between;font-size:12.5px;color:#64748B;font-weight:600;margin-bottom:6px;"><span>Sleep you need / night</span><span style="font-family:'IBM Plex Mono',monospace;color:#0F172A;">{{ sleepNeed }} h</span></div><input type="range" min="6" max="9" step="0.5" value="{{ sleepNeed }}" onInput="{{ onSleepNeed }}" /></div>
+        <div style="margin-bottom:18px;"><div style="display:flex;justify-content:space-between;font-size:12.5px;color:#64748B;font-weight:600;margin-bottom:6px;"><span>Sleep you usually get</span><span style="font-family:'IBM Plex Mono',monospace;color:#0F172A;">{{ sleepAct }} h</span></div><input type="range" min="3.5" max="9" step="0.5" value="{{ sleepAct }}" onInput="{{ onSleepAct }}" /></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ sleepDebt }}<span style="font-size:16px;color:#94A3B8;"> h / week</span></div><div style="font-size:12px;color:#94A3B8;margin-top:4px;">accumulated shortfall</div></div>
+          <span style="font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:{{ sleepBg }};color:{{ sleepColor }};text-align:right;">{{ sleepCat }}</span>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">You can’t fully “bank” lost sleep. A consistent wake time and morning light close the gap better than weekend catch-ups.</div>
+      </div>
+
+      <!-- HEART RATE ZONES -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FDECEC;display:flex;align-items:center;justify-content:center;font-size:20px;">❤️</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Target Heart-Rate Zones</h2></div>
+        <div style="margin-bottom:18px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Age (years)</label><input type="number" value="{{ hrAge }}" onInput="{{ onHrAge }}" /></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;"><span style="font-size:13px;color:#64748B;">Estimated max heart rate</span><span style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:500;color:#0F172A;font-variant-numeric:tabular-nums;">{{ hrMax }} bpm</span></div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="width:90px;font-size:13px;font-weight:600;color:#15803D;">Moderate</span><div style="flex:1;height:8px;border-radius:99px;background:linear-gradient(90deg,#86EFAC,#22C55E);"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:#0F172A;white-space:nowrap;font-variant-numeric:tabular-nums;">{{ hrModLo }}–{{ hrModHi }}</span></div>
+          <div style="display:flex;align-items:center;gap:12px;"><span style="width:90px;font-size:13px;font-weight:600;color:#B45309;">Vigorous</span><div style="flex:1;height:8px;border-radius:99px;background:linear-gradient(90deg,#FCD34D,#F59E0B);"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:#0F172A;white-space:nowrap;font-variant-numeric:tabular-nums;">{{ hrVigLo }}–{{ hrVigHi }}</span></div>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">An estimate (Tanaka formula). Medications and conditions affect heart rate — get clearance before vigorous exercise if you have heart concerns.</div>
+      </div>
+
+      <!-- BLOOD PRESSURE -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FDECEC;display:flex;align-items:center;justify-content:center;font-size:20px;">🩸</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Blood Pressure Category</h2></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Systolic (top)</label><input type="number" value="{{ bpSys }}" onInput="{{ onBpSys }}" /></div>
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Diastolic (bottom)</label><input type="number" value="{{ bpDia }}" onInput="{{ onBpDia }}" /></div>
+        </div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ bpSys }}/{{ bpDia }}</div><div style="font-size:12px;color:#94A3B8;margin-top:4px;">mmHg</div></div>
+          <span style="font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:{{ bpBg }};color:{{ bpColor }};text-align:right;">{{ bpCat }}</span>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">Categories follow ACC/AHA thresholds. One reading isn’t a diagnosis — pressure varies. A reading ≥180/120 with symptoms is an emergency.</div>
+      </div>
+
+      <!-- STEP TARGET -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#E6F6EE;display:flex;align-items:center;justify-content:center;font-size:20px;">👟</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Daily Step Target</h2></div>
+        <div style="margin-bottom:18px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:8px;">Where are you now?</label><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;"><sc-for list="{{ stepOpts }}" as="o" hint-placeholder-count="3"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ stepLo }}–{{ stepHi }}<span style="font-size:16px;color:#94A3B8;"> steps</span></div>
+          <div style="font-size:12.5px;color:#64748B;margin-top:8px;">{{ stepNote }}</div>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">Health benefits rise with steps and don’t require exactly 10,000. Aim a little above your current baseline and build gradually.</div>
+      </div>
+
+      <!-- PACK-YEARS -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FEF3E2;display:flex;align-items:center;justify-content:center;font-size:20px;">🚬</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Smoking Pack-Years</h2></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Cigarettes / day</label><input type="number" value="{{ smkCigs }}" onInput="{{ onSmkCigs }}" /></div>
+          <div><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Years smoked</label><input type="number" value="{{ smkYears }}" onInput="{{ onSmkYears }}" /></div>
+        </div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ packYears }}</div><div style="font-size:12px;color:#94A3B8;margin-top:4px;">pack-years</div></div>
+          <span style="font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:{{ pyBg }};color:{{ pyColor }};text-align:right;">{{ pyCat }}</span>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">Pack-years = (cigarettes per day ÷ 20) × years. Higher totals raise lung-cancer and heart-lung risk. Quitting at any point lowers future risk.</div>
+      </div>
+
+      <!-- TDEE -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FEEAD9;display:flex;align-items:center;justify-content:center;font-size:20px;">🔥</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Daily Energy (TDEE)</h2></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px;">
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Weight kg</label><input type="number" value="{{ tdeeW }}" onInput="{{ onTdeeW }}" /></div>
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Height cm</label><input type="number" value="{{ tdeeH }}" onInput="{{ onTdeeH }}" /></div>
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Age</label><input type="number" value="{{ tdeeAge }}" onInput="{{ onTdeeAge }}" /></div>
+        </div>
+        <div style="display:flex;gap:8px;margin-bottom:10px;"><sc-for list="{{ sexOpts }}" as="o" hint-placeholder-count="2"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:18px;"><sc-for list="{{ tdeeActOpts }}" as="o" hint-placeholder-count="4"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ tdee }}<span style="font-size:16px;color:#94A3B8;"> kcal/day</span></div>
+          <div style="font-size:12.5px;color:#64748B;margin-top:8px;">Resting needs ≈ {{ bmr }} kcal · this estimates your maintenance energy.</div>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">Mifflin-St Jeor estimate — a starting point, not a prescription. Needs vary; this isn’t a weight-loss plan.</div>
+      </div>
+
+      <!-- ALCOHOL UNITS -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#FDECEC;display:flex;align-items:center;justify-content:center;font-size:20px;">🍷</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Weekly Alcohol Units</h2></div>
+        <div style="margin-bottom:18px;"><label style="font-size:12.5px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Standard drinks per week</label><input type="number" value="{{ alcDrinks }}" onInput="{{ onAlcDrinks }}" /></div>
+        <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ alcUnits }}</div><div style="font-size:12px;color:#94A3B8;margin-top:4px;">UK units / week</div></div>
+          <span style="font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:{{ alcBg }};color:{{ alcColor }};text-align:right;">{{ alcCat }}</span>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:12px;line-height:1.5;">≈ {{ alcGrams }} g alcohol/week (1 standard drink ≈ 10 g ≈ 1.25 units). No level is risk-free; less is better and none is safest.</div>
+      </div>
+
+      <!-- CHILD BMI-FOR-AGE -->
+      <div style="background:#fff;border:1px solid #E4ECF3;border-radius:20px;padding:28px;grid-column:1 / -1;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;"><span style="width:40px;height:40px;border-radius:11px;background:#E1F0F0;display:flex;align-items:center;justify-content:center;font-size:20px;">🧒</span><h2 style="font-family:'Literata',serif;font-size:21px;font-weight:600;margin:0;color:#0F172A;">Child BMI-for-Age <span style="font-size:13px;color:#94A3B8;font-weight:400;">(2–18 years)</span></h2></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;gap:12px;margin-bottom:18px;">
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Weight kg</label><input type="number" value="{{ kidW }}" onInput="{{ onKidW }}" /></div>
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Height cm</label><input type="number" value="{{ kidH }}" onInput="{{ onKidH }}" /></div>
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Age (yrs)</label><input type="number" value="{{ kidAge }}" onInput="{{ onKidAge }}" /></div>
+          <div><label style="font-size:12px;color:#64748B;font-weight:600;display:block;margin-bottom:6px;">Sex</label><div style="display:flex;gap:6px;"><sc-for list="{{ kidSexOpts }}" as="o" hint-placeholder-count="2"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div></div>
+        </div>
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;">
+          <div style="background:#F8FAFC;border:1px solid #EEF3F7;border-radius:14px;padding:18px 24px;text-align:center;min-width:150px;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:500;color:#0F172A;line-height:1;font-variant-numeric:tabular-nums;">{{ kidBmi }}</div>
+            <div style="font-size:12px;color:#94A3B8;margin-top:4px;">kg/m²</div>
+          </div>
+          <div style="background:#EAF2F8;border:1px solid #D3E2EF;border-radius:14px;padding:16px 18px;">
+            <div style="font-size:13px;font-weight:600;color:#1D4E89;margin-bottom:10px;">Read this against a BMI-for-age percentile chart</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;">
+              <sc-for list="{{ kidBands }}" as="b" hint-placeholder-count="4"><div style="display:flex;align-items:center;gap:8px;font-size:12.5px;color:#33475F;"><span style="width:9px;height:9px;border-radius:50%;background:{{ b.color }};flex:none;"></span><span><strong>{{ b.pct }}</strong> · {{ b.label }}</span></div></sc-for>
+            </div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:#7A8AA0;margin-top:14px;line-height:1.5;">For children &amp; teens, BMI is interpreted by <strong>age- and sex-specific percentiles</strong> on a growth chart (WHO or CDC) — adult cut-offs do not apply. This gives the BMI number only; confirm the percentile and what it means with your paediatrician, who also tracks growth over time.</div>
+      </div>
+
+    </div>
+
+    <div style="max-width:1080px;margin:24px auto 0;display:flex;gap:14px;background:#EAF2F8;border:1px solid #D3E2EF;border-radius:14px;padding:18px 22px;font-size:13.5px;color:#33475F;line-height:1.6;">
+      <span style="font-size:17px;">ℹ️</span>
+      <span>These calculators give general educational estimates for self-reflection. They are not validated diagnostic tools. For abnormal results, symptoms, pregnancy, chronic disease, or before starting vigorous exercise with a health condition, consult a qualified clinician. See also the <a href="Orthobiosis Index.dc.html" style="color:#1D4E89;font-weight:600;">Orthobiosis Index</a> and <a href="Screening Navigator.dc.html" style="color:#1D4E89;font-weight:600;">Screening Navigator</a>.</span>
+    </div>
+  </section>
+
+  <footer style="background:#04101E;color:#9FB3C8;padding:56px 28px;text-align:center;">
+    <div style="max-width:760px;margin:0 auto;">
+      <div style="display:flex;align-items:center;justify-content:center;gap:11px;margin-bottom:18px;"><img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:30px;height:30px;border-radius:8px;object-fit:cover;display:block;" /><span style="font-family:'Literata',serif;font-weight:600;font-size:18px;color:#fff;">Orthobiosis</span></div>
+      <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:22px;font-size:14px;"><a href="Orthobiosis Home.dc.html" style="color:#9FB3C8;">Home</a><a href="Tools.dc.html" style="color:#9FB3C8;">Tools</a><a href="Orthobiosis Index.dc.html" style="color:#9FB3C8;">Index</a><a href="Screening Navigator.dc.html" style="color:#9FB3C8;">Screening</a><a href="Knowledge Library.dc.html" style="color:#9FB3C8;">Library</a></div>
+      <div style="font-size:12.5px;color:#5E748C;line-height:1.6;">Educational preventive-health information, not a substitute for professional medical advice, diagnosis or treatment. © 2026 Orthobiosis.com</div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state={theme:'morning', bmiW:65,bmiH:170, wWaist:85,wHeight:170, protW:65,protAct:'active', watW:65,watAct:'moderate', sleepNeed:8,sleepAct:6.5, hrAge:35, bpSys:120,bpDia:80, stepAct:'moderate', smkCigs:10,smkYears:10, tdeeW:65,tdeeH:170,tdeeAge:35,tdeeSex:'male',tdeeAct:'light', alcDrinks:7, kidW:25,kidH:120,kidAge:8,kidSex:'male'};
+  themes={morning:{'--hero-a':'#0c2a52','--hero-b':'#061A33','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(110,200,180,.16)'},afternoon:{'--hero-a':'#08213f','--hero-b':'#04101E','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(200,162,74,.20)'},evening:{'--hero-a':'#0a1626','--hero-b':'#04101E','--accent':'#F2B84B','--accent-soft':'#F6CE7E','--glow':'rgba(242,184,75,.22)'},night:{'--hero-a':'#050d18','--hero-b':'#020A14','--accent':'#F2B84B','--accent-soft':'#E8B968','--glow':'rgba(242,184,75,.14)'}};
+  clockGlyphs={morning:'☀',afternoon:'◐',evening:'☾',night:'★'};
+  clockTitles={morning:'Morning mode',afternoon:'Afternoon mode',evening:'Evening mode',night:'Night mode'};
+  componentDidMount(){let t=null;try{t=localStorage.getItem('ortho-theme');}catch(e){}{const h=new Date().getHours();t=h<11?'morning':h<16?'afternoon':h<20?'evening':'night';}this.applyTheme(t);}
+  applyTheme(t){const v=this.themes[t];if(!v)return;const r=document.documentElement;Object.entries(v).forEach(([k,val])=>r.style.setProperty(k,val));try{localStorage.setItem('ortho-theme',t);}catch(e){}this.setState({theme:t});}
+  num(e,d){const v=parseFloat(e.target.value);return isNaN(v)?d:v;}
+  renderVals(){
+    const s=this.state, theme=s.theme;
+    const clockModes=['morning','afternoon','evening','night'].map(k=>({glyph:this.clockGlyphs[k],title:this.clockTitles[k],onClick:()=>this.applyTheme(k),style:`border:none;cursor:pointer;width:30px;height:30px;border-radius:999px;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:inherit;transition:.2s;`+(theme===k?`background:var(--accent,#C8A24A);color:#04101E;`:`background:transparent;color:#9FB3C8;`)}));
+
+    // BMI
+    const hM=(s.bmiH||1)/100; let bmi=(s.bmiW>0&&hM>0)?s.bmiW/(hM*hM):0;
+    const bmiVal=bmi?bmi.toFixed(1):'—';
+    let bc;
+    if(!bmi) bc={t:'—',c:'#64748B',b:'#EEF3F7'};
+    else if(bmi<18.5) bc={t:'Underweight',c:'#3B82C4',b:'#EAF2F8'};
+    else if(bmi<23) bc={t:'Healthy range',c:'#15803D',b:'#E6F6EE'};
+    else if(bmi<25) bc={t:'Overweight (Asian)',c:'#B45309',b:'#FEF3E2'};
+    else if(bmi<30) bc={t:'Obese I (Asian)',c:'#C2410C',b:'#FEEAD9'};
+    else bc={t:'Obese II',c:'#B91C1C',b:'#FDECEC'};
+
+    // Waist-to-height
+    let wth=(s.wHeight>0)?s.wWaist/s.wHeight:0;
+    const wthVal=wth?wth.toFixed(2):'—';
+    let wc;
+    if(!wth) wc={t:'—',c:'#64748B',b:'#EEF3F7'};
+    else if(wth<0.4) wc={t:'Low',c:'#3B82C4',b:'#EAF2F8'};
+    else if(wth<0.5) wc={t:'Healthy',c:'#15803D',b:'#E6F6EE'};
+    else if(wth<0.6) wc={t:'Increased risk',c:'#B45309',b:'#FEF3E2'};
+    else wc={t:'High risk',c:'#B91C1C',b:'#FDECEC'};
+
+    // Protein
+    const protRanges={sedentary:[0.8,1.0,'General health, low activity'],active:[1.2,1.4,'Regular exercise or active job'],strength:[1.4,1.6,'Strength training or older adult']};
+    const pr=protRanges[s.protAct];
+    const protLo=Math.round(s.protW*pr[0]), protHi=Math.round(s.protW*pr[1]);
+    const protOpts=[['sedentary','Low'],['active','Active'],['strength','Strength']].map(([k,label])=>({label,onClick:()=>this.setState({protAct:k}),style:`border:1px solid ${s.protAct===k?'#061A33':'#DCE6EF'};background:${s.protAct===k?'#061A33':'#F8FAFC'};color:${s.protAct===k?'#fff':'#52617A'};cursor:pointer;font-family:inherit;font-size:13px;font-weight:500;padding:10px 6px;border-radius:9px;transition:.15s;`}));
+
+    // Water  ml/kg by level
+    const watLevels={light:[28,33,'Sedentary, cool'],moderate:[33,38,'Some activity / warm'],high:[38,45,'Active / hot climate']};
+    const wl=watLevels[s.watAct];
+    const watLoL=(s.watW*wl[0]/1000), watHiL=(s.watW*wl[1]/1000);
+    const watOpts=[['light','Low'],['moderate','Moderate'],['high','High/Hot']].map(([k,label])=>({label,onClick:()=>this.setState({watAct:k}),style:`border:1px solid ${s.watAct===k?'#061A33':'#DCE6EF'};background:${s.watAct===k?'#061A33':'#F8FAFC'};color:${s.watAct===k?'#fff':'#52617A'};cursor:pointer;font-family:inherit;font-size:13px;font-weight:500;padding:10px 6px;border-radius:9px;transition:.15s;`}));
+    const watGlasses=Math.round(((watLoL+watHiL)/2)*1000/250);
+
+    // Sleep debt
+    const deficit=Math.max(0,s.sleepNeed-s.sleepAct);
+    const sleepDebt=(deficit*7).toFixed(1);
+    let sc; const d=deficit*7;
+    if(d<=0) sc={t:'On track',c:'#15803D',b:'#E6F6EE'};
+    else if(d<7) sc={t:'Mild shortfall',c:'#B45309',b:'#FEF3E2'};
+    else if(d<14) sc={t:'Notable debt',c:'#C2410C',b:'#FEEAD9'};
+    else sc={t:'Large debt',c:'#B91C1C',b:'#FDECEC'};
+
+    // Heart rate (Tanaka 208 - 0.7*age)
+    const hrMax=s.hrAge>0?Math.round(208-0.7*s.hrAge):0;
+    const z=(p)=>Math.round(hrMax*p);
+
+    const seg=(on)=>`border:1px solid ${on?'#061A33':'#DCE6EF'};background:${on?'#061A33':'#F8FAFC'};color:${on?'#fff':'#52617A'};cursor:pointer;font-family:inherit;font-size:13px;font-weight:500;padding:10px 6px;border-radius:9px;transition:.15s;`;
+    const segSm=(on)=>`border:1px solid ${on?'#061A33':'#DCE6EF'};background:${on?'#061A33':'#F8FAFC'};color:${on?'#fff':'#52617A'};cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:500;padding:9px 4px;border-radius:8px;transition:.15s;`;
+
+    // Blood pressure (ACC/AHA)
+    let bpc;
+    if(!s.bpSys||!s.bpDia) bpc={t:'—',c:'#64748B',b:'#EEF3F7'};
+    else if(s.bpSys>=180||s.bpDia>=120) bpc={t:'Crisis — seek care',c:'#7F1D1D',b:'#FDE0E0'};
+    else if(s.bpSys>=140||s.bpDia>=90) bpc={t:'Stage 2',c:'#B91C1C',b:'#FDECEC'};
+    else if(s.bpSys>=130||s.bpDia>=80) bpc={t:'Stage 1',c:'#C2410C',b:'#FEEAD9'};
+    else if(s.bpSys>=120) bpc={t:'Elevated',c:'#B45309',b:'#FEF3E2'};
+    else bpc={t:'Normal',c:'#15803D',b:'#E6F6EE'};
+
+    // Step target
+    const stepMap={low:[5000,7000,'Build from sedentary — every extra 1,000 steps helps.'],moderate:[7000,9000,'A solid everyday target for most adults.'],high:[9000,12000,'Strong — keep variety and some brisk pace.']};
+    const sp=stepMap[s.stepAct];
+    const stepOpts=[['low','Low'],['moderate','Moderate'],['high','High']].map(([k,label])=>({label,onClick:()=>this.setState({stepAct:k}),style:seg(s.stepAct===k)}));
+
+    // Pack-years
+    const pyv=(s.smkCigs>0&&s.smkYears>0)?(s.smkCigs/20)*s.smkYears:0;
+    const packYears=pyv?pyv.toFixed(1):'0';
+    let pyc;
+    if(pyv<=0) pyc={t:'Non-smoker',c:'#15803D',b:'#E6F6EE'};
+    else if(pyv<10) pyc={t:'Lower',c:'#B45309',b:'#FEF3E2'};
+    else if(pyv<20) pyc={t:'Moderate',c:'#C2410C',b:'#FEEAD9'};
+    else pyc={t:'High',c:'#B91C1C',b:'#FDECEC'};
+
+    // TDEE (Mifflin-St Jeor)
+    const bmrN=(s.tdeeW>0&&s.tdeeH>0&&s.tdeeAge>0)?(10*s.tdeeW+6.25*s.tdeeH-5*s.tdeeAge+(s.tdeeSex==='male'?5:-161)):0;
+    const bmr=Math.round(bmrN);
+    const actF={sedentary:1.2,light:1.375,moderate:1.55,active:1.725};
+    const tdee=bmr>0?Math.round(bmr*actF[s.tdeeAct]):0;
+    const sexOpts=[['male','Male'],['female','Female']].map(([k,label])=>({label,onClick:()=>this.setState({tdeeSex:k}),style:seg(s.tdeeSex===k)+'flex:1;'}));
+    const tdeeActOpts=[['sedentary','Sedentary'],['light','Light'],['moderate','Moderate'],['active','Active']].map(([k,label])=>({label,onClick:()=>this.setState({tdeeAct:k}),style:segSm(s.tdeeAct===k)}));
+
+    // Alcohol units
+    const alcUnitsN=(s.alcDrinks>0)?s.alcDrinks*1.25:0;
+    const alcUnits=alcUnitsN?Math.round(alcUnitsN).toString():'0';
+    const alcGrams=Math.round((s.alcDrinks||0)*10);
+    let alcc;
+    if(alcUnitsN<=0) alcc={t:'None',c:'#15803D',b:'#E6F6EE'};
+    else if(alcUnitsN<=14) alcc={t:'Lower risk',c:'#B45309',b:'#FEF3E2'};
+    else if(alcUnitsN<=35) alcc={t:'Increasing',c:'#C2410C',b:'#FEEAD9'};
+    else alcc={t:'High risk',c:'#B91C1C',b:'#FDECEC'};
+
+    const kidBmiN=(s.kidW>0&&s.kidH>0)?(s.kidW/((s.kidH/100)*(s.kidH/100))):0;
+    const kidSexOpts=[['male','Boy'],['female','Girl']].map(([k,label])=>({label,onClick:()=>this.setState({kidSex:k}),style:seg(s.kidSex===k)+'flex:1;font-size:12px;padding:10px 4px;'}));
+    const kidBands=[{pct:'< 5th',label:'Underweight',color:'#3B82C4'},{pct:'5th–85th',label:'Healthy weight',color:'#15803D'},{pct:'85th–95th',label:'Overweight',color:'#B45309'},{pct:'≥ 95th',label:'Obese',color:'#B91C1C'}];
+
+    return {
+      clockModes,
+      kidW:s.kidW,kidH:s.kidH,kidAge:s.kidAge,onKidW:(e)=>this.setState({kidW:this.num(e,0)}),onKidH:(e)=>this.setState({kidH:this.num(e,0)}),onKidAge:(e)=>this.setState({kidAge:this.num(e,0)}),kidSexOpts,kidBands,kidBmi:kidBmiN?kidBmiN.toFixed(1):'—',
+      bmiW:s.bmiW,bmiH:s.bmiH,onBmiW:(e)=>this.setState({bmiW:this.num(e,0)}),onBmiH:(e)=>this.setState({bmiH:this.num(e,0)}),
+      bmiVal,bmiCat:bc.t,bmiColor:bc.c,bmiBg:bc.b,
+      wWaist:s.wWaist,wHeight:s.wHeight,onWWaist:(e)=>this.setState({wWaist:this.num(e,0)}),onWHeight:(e)=>this.setState({wHeight:this.num(e,0)}),
+      wthVal,wthCat:wc.t,wthColor:wc.c,wthBg:wc.b,
+      protW:s.protW,onProtW:(e)=>this.setState({protW:this.num(e,0)}),protOpts,protLo,protHi,protNote:pr[2],
+      watW:s.watW,onWatW:(e)=>this.setState({watW:this.num(e,0)}),watOpts,watLo:watLoL.toFixed(1),watHi:watHiL.toFixed(1),watGlasses,
+      sleepNeed:s.sleepNeed,sleepAct:s.sleepAct,onSleepNeed:(e)=>this.setState({sleepNeed:this.num(e,8)}),onSleepAct:(e)=>this.setState({sleepAct:this.num(e,6.5)}),
+      sleepDebt,sleepCat:sc.t,sleepColor:sc.c,sleepBg:sc.b,
+      hrAge:s.hrAge,onHrAge:(e)=>this.setState({hrAge:this.num(e,0)}),hrMax,hrModLo:z(0.64),hrModHi:z(0.76),hrVigLo:z(0.77),hrVigHi:z(0.95),
+      bpSys:s.bpSys,bpDia:s.bpDia,onBpSys:(e)=>this.setState({bpSys:this.num(e,0)}),onBpDia:(e)=>this.setState({bpDia:this.num(e,0)}),bpCat:bpc.t,bpColor:bpc.c,bpBg:bpc.b,
+      stepOpts,stepLo:sp[0].toLocaleString(),stepHi:sp[1].toLocaleString(),stepNote:sp[2],
+      smkCigs:s.smkCigs,smkYears:s.smkYears,onSmkCigs:(e)=>this.setState({smkCigs:this.num(e,0)}),onSmkYears:(e)=>this.setState({smkYears:this.num(e,0)}),packYears,pyCat:pyc.t,pyColor:pyc.c,pyBg:pyc.b,
+      tdeeW:s.tdeeW,tdeeH:s.tdeeH,tdeeAge:s.tdeeAge,onTdeeW:(e)=>this.setState({tdeeW:this.num(e,0)}),onTdeeH:(e)=>this.setState({tdeeH:this.num(e,0)}),onTdeeAge:(e)=>this.setState({tdeeAge:this.num(e,0)}),sexOpts,tdeeActOpts,tdee:tdee.toLocaleString(),bmr:bmr.toLocaleString(),
+      alcDrinks:s.alcDrinks,onAlcDrinks:(e)=>this.setState({alcDrinks:this.num(e,0)}),alcUnits,alcGrams,alcCat:alcc.t,alcColor:alcc.c,alcBg:alcc.b
+    };
+  }
+}
+</script>
+</body>
+</html>

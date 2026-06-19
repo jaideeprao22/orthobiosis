@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  *{box-sizing:border-box;}
+  @media (max-width:820px){
+    [style*="grid-template-columns"]{grid-template-columns:1fr !important;}
+    [style*="display: grid"]{gap:14px !important;}
+    h1{font-size:clamp(28px,7.6vw,42px) !important;line-height:1.1 !important;}
+    h2{font-size:clamp(23px,5.6vw,32px) !important;line-height:1.16 !important;}
+    section{padding-left:18px !important;padding-right:18px !important;}
+    aside{display:none !important;}
+    header nav{flex-wrap:wrap !important;gap:10px !important;padding:10px 14px !important;}
+    header nav > div[style*="flex: 1"]{order:3 !important;flex-basis:100% !important;min-width:100% !important;overflow-x:auto !important;gap:18px !important;margin-left:0 !important;}
+    header nav > div[style*="flex: 1"] > a{white-space:nowrap !important;}
+    [style*="padding: 48px"],[style*="padding: 44px"],[style*="padding: 52px"],[style*="padding: 46px"],[style*="padding: 56px"],[style*="padding: 30px 32px"]{padding:24px !important;}
+  }
+  body{margin:0;background:#061A33;}
+  ::selection{background:rgba(200,162,74,.3);}
+  a{text-decoration:none;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
+</style>
+</helmet>
+
+<div style="font-family:'IBM Plex Sans',system-ui,sans-serif;background:#F4F8FB;color:#0F172A;overflow-x:hidden;min-height:100vh;">
+  <div style="background:#04101E;color:#9FB3C8;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 20px;">Educational self-reflection score — not a validated diagnostic tool &nbsp;·&nbsp; Consult a clinician for medical decisions</div>
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(6,26,51,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,162,74,.18);">
+    <nav style="max-width:1280px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px;">
+      <a href="Orthobiosis Home.dc.html" style="display:flex;align-items:center;gap:11px;flex:none;">
+        <img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:34px;height:34px;border-radius:9px;object-fit:cover;display:block;flex:none;" />
+        <span style="font-family:'Literata',serif;font-weight:600;font-size:19px;color:#fff;">Orthobiosis</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:26px;margin-left:8px;flex:1;">
+        <a href="Start Here.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Start Here</a>
+        <a href="The 12 Pillars.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">The 12 Pillars</a>
+        <a href="Knowledge Library.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Library</a>
+        <a href="Tools.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Tools</a>
+        <a href="The Second Brain.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Research</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:4px;flex:none;">
+        <sc-for list="{{ clockModes }}" as="m" hint-placeholder-count="4"><button onClick="{{ m.onClick }}" title="{{ m.title }}" style="{{ m.style }}">{{ m.glyph }}</button></sc-for>
+      </div>
+    </nav>
+  </header>
+
+  <!-- intro -->
+  <section style="background:linear-gradient(160deg,var(--hero-a,#0c2a52),var(--hero-b,#061A33) 70%);color:#fff;padding:54px 28px 46px;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse 50% 70% at 85% 10%,var(--glow,rgba(200,162,74,.18)),transparent 70%);"></div>
+    <div style="position:relative;max-width:1180px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft,#E3C878);margin-bottom:14px;">Signature Tool</div>
+      <h1 style="font-family:'Literata',serif;font-weight:600;font-size:42px;line-height:1.1;margin:0 0 12px;">Your Orthobiosis Index</h1>
+      <p style="font-size:17px;line-height:1.55;color:#B8C7D9;max-width:620px;font-weight:300;margin:0;">Answer twelve quick questions — one per pillar. Your score updates live, with your weakest domains and one next action for each. This is educational self-reflection, never a diagnosis.</p>
+    </div>
+  </section>
+
+  <section style="padding:36px 28px 90px;">
+    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start;">
+
+      <!-- QUESTIONS -->
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <sc-for list="{{ questions }}" as="q" hint-placeholder-count="12">
+          <div style="background:#fff;border:1px solid #E4ECF3;border-radius:18px;padding:24px 26px;">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:6px;">
+              <span style="width:36px;height:36px;border-radius:10px;background:#061A33;display:flex;align-items:center;justify-content:center;font-size:17px;flex:none;">{{ q.icon }}</span>
+              <div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#C8A24A;letter-spacing:.08em;">PILLAR {{ q.num }}</div><div style="font-family:'Literata',serif;font-size:18px;font-weight:600;color:#0F172A;line-height:1.2;">{{ q.pillar }}</div></div>
+            </div>
+            <div style="font-size:15px;color:#475569;margin:10px 0 16px;line-height:1.5;">{{ q.question }}</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;">
+              <sc-for list="{{ q.options }}" as="o" hint-placeholder-count="4"><button onClick="{{ o.onClick }}" style="{{ o.style }}">{{ o.label }}</button></sc-for>
+            </div>
+          </div>
+        </sc-for>
+
+        <!-- result detail -->
+        <div style="background:#061A33;border-radius:20px;padding:32px;color:#fff;margin-top:8px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent,#C8A24A);margin-bottom:18px;">Your weakest pillars · start here</div>
+          <sc-if value="{{ hasAnswers }}" hint-placeholder-val="{{ true }}">
+            <div>
+              <sc-for list="{{ weakest }}" as="w" hint-placeholder-count="3">
+                <div style="display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);">
+                  <span style="width:40px;height:40px;border-radius:11px;background:rgba(200,162,74,.16);display:flex;align-items:center;justify-content:center;font-size:18px;flex:none;">{{ w.icon }}</span>
+                  <div style="flex:1;">
+                    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;"><span style="font-weight:600;font-size:15px;">{{ w.pillar }}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:{{ w.color }};font-variant-numeric:tabular-nums;">{{ w.score }}/100</span></div>
+                    <div style="font-size:13.5px;line-height:1.5;color:#B8C7D9;"><strong style="color:#E3C878;">Next action:</strong> {{ w.action }}</div>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ noAnswers }}" hint-placeholder-val="{{ false }}">
+            <div style="font-size:14.5px;color:#9FB3C8;line-height:1.6;">Answer the questions above and your weakest pillars — with a concrete next action for each — will appear here.</div>
+          </sc-if>
+        </div>
+      </div>
+
+      <!-- STICKY SCORE -->
+      <div style="position:sticky;top:92px;display:flex;flex-direction:column;gap:16px;">
+        <div style="background:#fff;border:1px solid #E4ECF3;border-radius:22px;padding:30px;text-align:center;box-shadow:0 24px 56px -40px rgba(6,26,51,.4);">
+          <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#94A3B8;font-weight:600;margin-bottom:18px;">Your Index</div>
+          <div style="position:relative;width:200px;height:200px;margin:0 auto 18px;">
+            <svg viewBox="0 0 200 200" style="width:100%;height:100%;transform:rotate(-90deg);">
+              <circle cx="100" cy="100" r="86" fill="none" stroke="#EAF0F5" stroke-width="15"/>
+              <circle cx="100" cy="100" r="86" fill="none" stroke="{{ bandColor }}" stroke-width="15" stroke-linecap="round" stroke-dasharray="{{ dash }}" style="transition:stroke-dasharray .5s ease, stroke .4s ease;"/>
+            </svg>
+            <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:56px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums;color:#0F172A;">{{ score }}</div>
+              <div style="font-size:12px;color:#94A3B8;letter-spacing:.05em;">of 100</div>
+            </div>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:600;margin-bottom:16px;background:{{ bandBg }};color:{{ bandColor }};"><span style="width:8px;height:8px;border-radius:50%;background:{{ bandColor }};"></span>{{ bandLabel }}</div>
+          <div style="height:8px;border-radius:99px;background:#EAF0F5;overflow:hidden;margin-bottom:10px;"><div style="height:100%;width:{{ progressPct }};background:var(--accent,#C8A24A);border-radius:99px;transition:width .3s;"></div></div>
+          <div style="font-size:12.5px;color:#64748B;font-family:'IBM Plex Mono',monospace;">{{ answeredLabel }}</div>
+          <button onClick="{{ reset }}" style="margin-top:18px;width:100%;background:#F1F6FA;border:1px solid #E1E9F0;color:#52617A;cursor:pointer;font-family:inherit;font-size:13px;font-weight:500;padding:10px;border-radius:10px;">↺ Reset answers</button>
+        </div>
+
+        <div style="background:#fff;border:1px solid #E4ECF3;border-radius:18px;padding:22px;">
+          <div style="font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#94A3B8;font-weight:600;margin-bottom:14px;">Interpretation bands</div>
+          <sc-for list="{{ bands }}" as="b" hint-placeholder-count="5">
+            <div style="{{ b.rowStyle }}">
+              <span style="width:54px;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#64748B;font-variant-numeric:tabular-nums;">{{ b.range }}</span>
+              <span style="width:9px;height:9px;border-radius:50%;background:{{ b.color }};flex:none;"></span>
+              <span style="font-size:13px;color:#334155;">{{ b.label }}</span>
+            </div>
+          </sc-for>
+        </div>
+
+        <div style="background:#EAF2F8;border:1px solid #D3E2EF;border-radius:14px;padding:16px 18px;font-size:12.5px;color:#33475F;line-height:1.55;">This score is an educational self-reflection across 12 pillars. It is not a validated diagnostic instrument. For symptoms or abnormal readings, consult a qualified clinician.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#04101E;color:#9FB3C8;padding:48px 28px;text-align:center;">
+    <div style="max-width:760px;margin:0 auto;">
+      <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:18px;font-size:14px;"><a href="Orthobiosis Home.dc.html" style="color:#9FB3C8;">Home</a><a href="The 12 Pillars.dc.html" style="color:#9FB3C8;">Pillars</a><a href="Knowledge Library.dc.html" style="color:#9FB3C8;">Library</a><a href="Tools.dc.html" style="color:#9FB3C8;">Tools</a></div>
+      <div style="font-size:12.5px;color:#5E748C;line-height:1.6;">Educational preventive-health information, not a substitute for professional medical advice. © 2026 Orthobiosis.com</div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state={theme:'morning',answers:Array(12).fill(null)};
+  themes={morning:{'--hero-a':'#0c2a52','--hero-b':'#061A33','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(110,200,180,.16)'},afternoon:{'--hero-a':'#08213f','--hero-b':'#04101E','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(200,162,74,.20)'},evening:{'--hero-a':'#0a1626','--hero-b':'#04101E','--accent':'#F2B84B','--accent-soft':'#F6CE7E','--glow':'rgba(242,184,75,.22)'},night:{'--hero-a':'#050d18','--hero-b':'#020A14','--accent':'#F2B84B','--accent-soft':'#E8B968','--glow':'rgba(242,184,75,.14)'}};
+  clockGlyphs={morning:'☀',afternoon:'◐',evening:'☾',night:'★'};
+  clockTitles={morning:'Morning mode',afternoon:'Afternoon mode',evening:'Evening mode',night:'Night mode'};
+  opts4=['Rarely','Sometimes','Often','Almost always'];
+  qs=[
+    {num:'01',icon:'🍲',pillar:'Food & Nutrition',question:'How often do your meals centre on vegetables, whole grains/millets, legumes and adequate protein rather than ultra-processed foods?',action:'Build your next plate as ½ vegetables, ¼ whole grains, ¼ protein. Read one food label before buying.'},
+    {num:'02',icon:'🚶',pillar:'Movement & Sitting',question:'How often do you reach ~30 minutes of activity and break up long periods of sitting?',action:'Take a 2–3 minute movement break every 30–45 minutes, and a 10-minute walk after one meal today.'},
+    {num:'03',icon:'🌙',pillar:'Sleep & Circadian',question:'How often do you get consistent, sufficient sleep with a regular wake time and morning light?',action:'Set one consistent wake time and get 10–15 minutes of morning daylight tomorrow.'},
+    {num:'04',icon:'🧠',pillar:'Mind & Stress',question:'How often do you feel able to manage stress and recover, rather than feeling persistently overwhelmed?',action:'Try a 5-minute slow-breathing reset daily; name one stressor you can act on this week.'},
+    {num:'05',icon:'📱',pillar:'Digital Wellbeing',question:'How often is your screen use intentional — without compulsive checking or late-night scrolling?',action:'Move social apps off your home screen and set a digital sunset 60 minutes before bed.'},
+    {num:'06',icon:'🚭',pillar:'Tobacco & Alcohol',question:'How often are your days free of tobacco and within low-risk alcohol limits?',action:'Track tobacco-free and alcohol-free days this week; if you use tobacco, set a quit date.'},
+    {num:'07',icon:'🩺',pillar:'Preventive Screening',question:'How up to date are you with age-appropriate checks (blood pressure, glucose, lipids, relevant cancers)?',action:'Check whether your BP has been measured in the last year; note your age-appropriate screens.'},
+    {num:'08',icon:'❤️',pillar:'Metabolic Awareness',question:'How aware are you of your own numbers — waist, BP, blood sugar, lipids — and acting on them?',action:'Measure your waist at the navel and compare waist-to-height ratio (aim < 0.5).'},
+    {num:'09',icon:'🦠',pillar:'Gut & Food Hygiene',question:'How often do you eat a wide variety of plants/fibre and follow basic food & water hygiene?',action:'Add one new plant type today; aim over weeks for ~30 different plants per week.'},
+    {num:'10',icon:'🌿',pillar:'Environment',question:'How often do you protect yourself from air pollution, unsafe water, heat and noise where you can?',action:'Check today’s air quality before outdoor exercise; ventilate while cooking.'},
+    {num:'11',icon:'🤝',pillar:'Social & Purpose',question:'How often do you feel connected to others and a sense of purpose or meaningful routine?',action:'Reach out to one person today and protect one weekly ritual that gives you meaning.'},
+    {num:'12',icon:'🌳',pillar:'Healthy Ageing',question:'How often do you train strength and balance to protect long-term functional capacity?',action:'Add two short strength sessions this week; try a 30-second sit-to-stand test.'}
+  ];
+  bandDefs=[{min:90,range:'90–100',label:'Excellent preventive rhythm',color:'#10B981',bg:'#E7F8F0'},{min:75,range:'75–89',label:'Strong right-living pattern',color:'#2EAD7A',bg:'#E9F7F0'},{min:60,range:'60–74',label:'Improving rhythm',color:'#C8A24A',bg:'#FBF3DF'},{min:40,range:'40–59',label:'Foundation stage',color:'#F59E0B',bg:'#FEF3E2'},{min:0,range:'0–39',label:'Needs lifestyle attention',color:'#DC2626',bg:'#FDECEC'}];
+  componentDidMount(){let t=null;try{t=localStorage.getItem('ortho-theme');}catch(e){}{const h=new Date().getHours();t=h<11?'morning':h<16?'afternoon':h<20?'evening':'night';}this.applyTheme(t);}
+  applyTheme(t){const v=this.themes[t];if(!v)return;const r=document.documentElement;Object.entries(v).forEach(([k,val])=>r.style.setProperty(k,val));try{localStorage.setItem('ortho-theme',t);}catch(e){}this.setState({theme:t});}
+  pick(qi,oi){const a=this.state.answers.slice();a[qi]=oi;this.setState({answers:a});}
+  band(s){for(const b of this.bandDefs){if(s>=b.min)return b;}return this.bandDefs[this.bandDefs.length-1];}
+  renderVals(){
+    const theme=this.state.theme, ans=this.state.answers;
+    const clockModes=['morning','afternoon','evening','night'].map(k=>({glyph:this.clockGlyphs[k],title:this.clockTitles[k],onClick:()=>this.applyTheme(k),style:`border:none;cursor:pointer;width:30px;height:30px;border-radius:999px;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:inherit;transition:.2s;`+(theme===k?`background:var(--accent,#C8A24A);color:#04101E;`:`background:transparent;color:#9FB3C8;`)}));
+    const scoreMap=[2.5,5,7.5,10];
+    const questions=this.qs.map((q,qi)=>({...q,options:this.opts4.map((label,oi)=>({label,onClick:()=>this.pick(qi,oi),style:`border:1px solid ${ans[qi]===oi?'#061A33':'#DCE6EF'};background:${ans[qi]===oi?'#061A33':'#F8FAFC'};color:${ans[qi]===oi?'#fff':'#52617A'};cursor:pointer;font-family:inherit;font-size:12.5px;font-weight:500;padding:11px 6px;border-radius:10px;transition:.15s;line-height:1.2;`}))}));
+    const answeredCount=ans.filter(a=>a!==null).length;
+    const total=ans.reduce((s,a)=>s+(a===null?0:scoreMap[a]),0);
+    const score=Math.round(total/12*10);
+    const b=this.band(score);
+    const circ=2*Math.PI*86;
+    const dash=`${(score/100*circ).toFixed(1)} ${circ.toFixed(1)}`;
+    const perPillar=this.qs.map((q,qi)=>({pillar:q.pillar,icon:q.icon,action:q.action,score:ans[qi]===null?null:scoreMap[ans[qi]]*10}));
+    const answeredPillars=perPillar.filter(p=>p.score!==null).sort((x,y)=>x.score-y.score);
+    const weakest=answeredPillars.slice(0,3).map(p=>({...p,color:p.score<40?'#DC2626':p.score<60?'#F59E0B':p.score<75?'#C8A24A':'#2EAD7A'}));
+    const bands=this.bandDefs.map(bd=>({range:bd.range,label:bd.label,color:bd.color,rowStyle:`display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:9px;margin-bottom:2px;`+(bd.min===b.min&&answeredCount>0?`background:${bd.bg};`:``)}));
+    return {
+      clockModes, questions,
+      score, dash, bandColor:b.color, bandBg:b.bg, bandLabel:answeredCount>0?b.label:'Awaiting answers',
+      progressPct:Math.round(answeredCount/12*100)+'%',
+      answeredLabel:`${answeredCount} of 12 pillars answered`,
+      hasAnswers:answeredCount>0, noAnswers:answeredCount===0,
+      weakest, bands,
+      reset:()=>this.setState({answers:Array(12).fill(null)})
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  *{box-sizing:border-box;}
+  @media (max-width:820px){
+    [style*="grid-template-columns"]{grid-template-columns:1fr !important;}
+    [style*="display: grid"]{gap:14px !important;}
+    h1{font-size:clamp(28px,7.6vw,42px) !important;line-height:1.1 !important;}
+    h2{font-size:clamp(23px,5.6vw,32px) !important;line-height:1.16 !important;}
+    section{padding-left:18px !important;padding-right:18px !important;}
+    aside{display:none !important;}
+    header nav{flex-wrap:wrap !important;gap:10px !important;padding:10px 14px !important;}
+    header nav > div[style*="flex: 1"]{order:3 !important;flex-basis:100% !important;min-width:100% !important;overflow-x:auto !important;gap:18px !important;margin-left:0 !important;}
+    header nav > div[style*="flex: 1"] > a{white-space:nowrap !important;}
+    [style*="padding: 48px"],[style*="padding: 44px"],[style*="padding: 52px"],[style*="padding: 46px"],[style*="padding: 56px"],[style*="padding: 30px 32px"]{padding:24px !important;}
+  }
+  body{margin:0;background:#061A33;}
+  ::selection{background:rgba(200,162,74,.3);}
+  a{text-decoration:none;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
+</style>
+</helmet>
+
+<div style="font-family:'IBM Plex Sans',system-ui,sans-serif;background:#EAF2F8;color:#0F172A;overflow-x:hidden;min-height:100vh;">
+  <div style="background:#04101E;color:#9FB3C8;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 20px;">Protocols are educational guided plans, not medical prescriptions &nbsp;·&nbsp; Check the “consult first” note for each</div>
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(6,26,51,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,162,74,.18);">
+    <nav style="max-width:1280px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px;">
+      <a href="Orthobiosis Home.dc.html" style="display:flex;align-items:center;gap:11px;flex:none;">
+        <img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:34px;height:34px;border-radius:9px;object-fit:cover;display:block;flex:none;" />
+        <span style="font-family:'Literata',serif;font-weight:600;font-size:19px;color:#fff;">Orthobiosis</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:24px;margin-left:8px;flex:1;">
+        <a href="Start Here.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Start Here</a>
+        <a href="The 12 Pillars.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Pillars</a>
+        <a href="Knowledge Library.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Library</a>
+        <a href="Tools.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Tools</a>
+        <a href="Protocols.dc.html" style="color:var(--accent-soft,#E3C878);font-size:14.5px;font-weight:600;">Protocols</a>
+        <a href="Screening Navigator.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Screening</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:4px;flex:none;">
+        <sc-for list="{{ clockModes }}" as="m" hint-placeholder-count="4"><button onClick="{{ m.onClick }}" title="{{ m.title }}" style="{{ m.style }}">{{ m.glyph }}</button></sc-for>
+      </div>
+      <a href="Orthobiosis Index.dc.html" style="flex:none;background:var(--accent,#C8A24A);color:#04101E;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;">Index</a>
+    </nav>
+  </header>
+
+  <section style="background:linear-gradient(160deg,var(--hero-a,#0c2a52),var(--hero-b,#061A33) 70%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 85% 20%,var(--glow,rgba(200,162,74,.18)),transparent 70%);"></div>
+    <div style="position:relative;max-width:1080px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft,#E3C878);margin-bottom:16px;">Guided Protocols</div>
+      <h1 style="font-family:'Literata',serif;font-weight:600;font-size:48px;line-height:1.08;margin:0 0 16px;max-width:680px;text-wrap:balance;">Turn knowledge into a plan you can follow</h1>
+      <p style="font-size:18px;line-height:1.6;color:#B8C7D9;max-width:620px;font-weight:300;margin:0;">Protocols convert the pillars into structured, time-boxed action — with daily steps, a weekly review, low-cost and family versions, and clear red flags. Choose one and start.</p>
+    </div>
+  </section>
+
+  <section style="padding:56px 28px 90px;">
+    <div style="max-width:1280px;margin:0 auto;display:grid;grid-template-columns:330px 1fr;gap:28px;align-items:start;">
+      <!-- list -->
+      <div style="position:sticky;top:92px;display:flex;flex-direction:column;gap:14px;">
+        <div style="background:#fff;border:1px solid #DCE7F0;border-radius:18px;padding:10px;display:flex;flex-direction:column;gap:2px;">
+          <sc-for list="{{ protoList }}" as="p" hint-placeholder-count="8">
+            <button onClick="{{ p.onClick }}" style="{{ p.style }}">
+              <span style="font-size:19px;width:30px;flex:none;text-align:center;">{{ p.icon }}</span>
+              <span style="flex:1;text-align:left;"><span style="display:block;font-size:14.5px;font-weight:600;line-height:1.2;">{{ p.title }}</span><span style="display:block;font-size:12px;opacity:.7;margin-top:2px;">{{ p.tag }}</span></span>
+            </button>
+          </sc-for>
+        </div>
+        <div style="background:#061A33;border-radius:16px;padding:20px;color:#fff;">
+          <div style="font-size:13px;color:#9FB3C8;line-height:1.55;margin-bottom:12px;">Not sure where to start? Your Orthobiosis Index highlights your weakest pillars.</div>
+          <a href="Orthobiosis Index.dc.html" style="display:inline-block;background:var(--accent,#C8A24A);color:#04101E;font-weight:600;font-size:13px;padding:10px 16px;border-radius:9px;">Take the Index →</a>
+        </div>
+      </div>
+
+      <!-- detail -->
+      <div style="background:#fff;border:1px solid #DCE7F0;border-radius:24px;padding:44px;box-shadow:0 24px 60px -42px rgba(6,26,51,.4);">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:4px;">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <span style="width:60px;height:60px;border-radius:15px;background:#061A33;display:flex;align-items:center;justify-content:center;font-size:28px;flex:none;">{{ active.icon }}</span>
+            <div>
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#C8A24A;letter-spacing:.1em;">{{ active.tag }}</div>
+              <h2 style="font-family:'Literata',serif;font-weight:600;font-size:30px;line-height:1.12;margin:4px 0 0;color:#0F172A;">{{ active.title }}</h2>
+            </div>
+          </div>
+          <span style="background:#E6F6EE;color:#15803D;font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:999px;white-space:nowrap;">{{ active.benefit }}</span>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0;">
+          <div style="background:#F4F8FB;border:1px solid #E4ECF3;border-radius:14px;padding:18px;"><div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#1D4E89;font-weight:700;margin-bottom:8px;">Who it’s for</div><div style="font-size:14px;line-height:1.55;color:#475569;">{{ active.who }}</div></div>
+          <div style="background:#FEF6E4;border:1px solid #F0E2C0;border-radius:14px;padding:18px;"><div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#B45309;font-weight:700;margin-bottom:8px;">Consult a doctor first if</div><div style="font-size:14px;line-height:1.55;color:#475569;">{{ active.consult }}</div></div>
+        </div>
+
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#94A3B8;margin:6px 0 14px;">The plan</div>
+        <div style="margin-bottom:28px;">
+          <sc-for list="{{ active.steps }}" as="s" hint-placeholder-count="7">
+            <div style="display:flex;gap:16px;padding:13px 0;border-bottom:1px solid #EEF3F7;">
+              <span style="width:48px;height:40px;border-radius:11px;background:#EAF2F8;color:#1D4E89;font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:12.5px;display:flex;align-items:center;justify-content:center;flex:none;">{{ s.label }}</span>
+              <div><div style="font-weight:600;font-size:15px;color:#0F172A;margin-bottom:2px;">{{ s.title }}</div><div style="font-size:14px;line-height:1.55;color:#52617A;">{{ s.body }}</div></div>
+            </div>
+          </sc-for>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px;">
+          <div style="background:#F1FAF5;border:1px solid #D6EEE0;border-radius:14px;padding:18px;"><div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#15803D;font-weight:700;margin-bottom:8px;">💡 Low-cost version</div><div style="font-size:13.5px;line-height:1.55;color:#3A5142;">{{ active.lowCost }}</div></div>
+          <div style="background:#EEF2FB;border:1px solid #DDE4F3;border-radius:14px;padding:18px;"><div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#3730A3;font-weight:700;margin-bottom:8px;">👪 Family version</div><div style="font-size:13.5px;line-height:1.55;color:#3A3C58;">{{ active.family }}</div></div>
+        </div>
+
+        <div style="display:flex;gap:12px;background:#FDECEC;border:1px solid #F5C6C6;border-left:4px solid #DC2626;border-radius:12px;padding:16px 18px;margin-bottom:24px;">
+          <span style="font-size:18px;">🚩</span>
+          <div style="font-size:13.5px;line-height:1.55;color:#5A3838;"><strong style="color:#B91C1C;">Red flags:</strong> {{ active.redFlags }}</div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button style="background:#061A33;color:#fff;border:none;cursor:pointer;font-family:inherit;font-size:14px;font-weight:600;padding:13px 22px;border-radius:11px;">⤓ Download printable checklist</button>
+          <a href="{{ active.readHref }}" style="background:#fff;color:#475569;border:1px solid #D5E0EA;font-size:14px;font-weight:500;padding:13px 22px;border-radius:11px;">Read the related guide →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#04101E;color:#9FB3C8;padding:56px 28px;text-align:center;">
+    <div style="max-width:760px;margin:0 auto;">
+      <div style="display:flex;align-items:center;justify-content:center;gap:11px;margin-bottom:18px;"><img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:30px;height:30px;border-radius:8px;object-fit:cover;display:block;" /><span style="font-family:'Literata',serif;font-weight:600;font-size:18px;color:#fff;">Orthobiosis</span></div>
+      <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:22px;font-size:14px;"><a href="Orthobiosis Home.dc.html" style="color:#9FB3C8;">Home</a><a href="Knowledge Library.dc.html" style="color:#9FB3C8;">Library</a><a href="Tools.dc.html" style="color:#9FB3C8;">Tools</a><a href="Screening Navigator.dc.html" style="color:#9FB3C8;">Screening</a><a href="Orthobiosis Index.dc.html" style="color:#9FB3C8;">Index</a></div>
+      <div style="font-size:12.5px;color:#5E748C;line-height:1.6;">Educational guided plans, not medical prescriptions or a substitute for professional advice. © 2026 Orthobiosis.com</div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state={theme:'morning',active:0};
+  themes={morning:{'--hero-a':'#0c2a52','--hero-b':'#061A33','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(110,200,180,.16)'},afternoon:{'--hero-a':'#08213f','--hero-b':'#04101E','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(200,162,74,.20)'},evening:{'--hero-a':'#0a1626','--hero-b':'#04101E','--accent':'#F2B84B','--accent-soft':'#F6CE7E','--glow':'rgba(242,184,75,.22)'},night:{'--hero-a':'#050d18','--hero-b':'#020A14','--accent':'#F2B84B','--accent-soft':'#E8B968','--glow':'rgba(242,184,75,.14)'}};
+  clockGlyphs={morning:'☀',afternoon:'◐',evening:'☾',night:'★'};
+  clockTitles={morning:'Morning mode',afternoon:'Afternoon mode',evening:'Evening mode',night:'Night mode'};
+  protocols=[
+    {icon:'🌙',tag:'7-DAY RESET',title:'7-Day Sleep Reset',benefit:'May improve sleep regularity',who:'Adults with irregular or poor sleep who want a structured restart.',consult:'You have loud snoring with pauses, severe daytime sleepiness, or insomnia lasting weeks.',readHref:'Article.dc.html?slug=sleep-preventive-medicine',
+      steps:[{label:'D1',title:'Set the anchor',body:'Choose one fixed wake time for all 7 days.'},{label:'D2',title:'Morning light',body:'10–15 min daylight within an hour of waking.'},{label:'D3',title:'Caffeine cut-off',body:'No caffeine after early afternoon.'},{label:'D4',title:'Wind-down',body:'A 30-minute calm, low-light routine before bed.'},{label:'D5',title:'Screen sunset',body:'Stop stimulating screens 60 min before sleep.'},{label:'D6',title:'Bedroom reset',body:'Cool, dark, quiet; bed for sleep only.'},{label:'D7',title:'Review',body:'Keep the two changes that helped most.'}],
+      lowCost:'Free: a fixed wake time, daylight and a dark room cost nothing. An eye mask and earplugs are optional cheap aids.',family:'Set a household “screens down” and lights-dim time; protect children’s consistent bedtimes too.',redFlags:'Choking/gasping in sleep, severe daytime sleepiness, or falling asleep while driving — seek assessment for sleep apnoea.'},
+    {icon:'📱',tag:'7-DAY RESET',title:'7-Day Digital Reset',benefit:'May reclaim attention & sleep',who:'Anyone feeling pulled by compulsive phone use or losing sleep to screens.',consult:'Use tied to gambling/betting, or severe anxiety when offline.',readHref:'Article.dc.html?slug=digital-fasting',
+      steps:[{label:'D1',title:'Audit',body:'Check screen-time stats; note top 3 time-sinks. No changes.'},{label:'D2',title:'Notifications',body:'Turn off all non-essential notifications.'},{label:'D3',title:'Rearrange',body:'Move magnetic apps off the home screen.'},{label:'D4',title:'Screen sunset',body:'Charge the phone outside the bedroom.'},{label:'D5',title:'Single-task',body:'One focused block with phone in another room.'},{label:'D6',title:'Replace',body:'Swap one scroll for a walk, call or hobby.'},{label:'D7',title:'Keep rules',body:'Lock in 2–3 permanent rules.'}],
+      lowCost:'Entirely free — it’s about settings and placement, not purchases.',family:'Agree a family “digital sunset” and screen-free meals; lead by example.',redFlags:'Compulsion linked to betting, self-harm content, or severe distress offline — seek professional help.'},
+    {icon:'🧂',tag:'14-DAY PLAN',title:'14-Day Salt Reduction',benefit:'May support blood pressure',who:'Adults wanting to lower dietary sodium, especially with high-normal BP.',consult:'You have heart, kidney or liver disease, or a clinician-set sodium target.',readHref:'Article.dc.html?slug=salt-sugar-oil',
+      steps:[{label:'D1–2',title:'Audit',body:'Note table salt use and how fast salt/packaged snacks deplete.'},{label:'D3–5',title:'Table salt off',body:'Remove the shaker; taste before adding.'},{label:'D6–8',title:'Cut hidden salt',body:'Reduce packaged/processed high-sodium foods.'},{label:'D9–11',title:'Flavour swaps',body:'Build taste with spices, herbs, lime, garlic.'},{label:'D12–14',title:'Lock in',body:'Recheck the household salt tin; set a new norm.'}],
+      lowCost:'Uses cheaper whole foods and home spices instead of packaged items — often saves money.',family:'Do a household salt/sugar/oil audit together; cook lower-salt for everyone.',redFlags:'Swelling, breathlessness or known high BP — get BP checked and follow individualised advice.'},
+    {icon:'🚶',tag:'21-DAY PLAN',title:'21-Day Walking Restart',benefit:'May rebuild activity habit',who:'People restarting after inactivity who want a gentle, progressive build.',consult:'Chest pain on exertion, severe breathlessness, or recent heart event — get clearance first.',readHref:'Article.dc.html?slug=walking-preventive-medicine',
+      steps:[{label:'W1',title:'Anchor',body:'A 10-minute walk after one meal, daily.'},{label:'W2',title:'Add a second',body:'Two short walks most days; take stairs when you can.'},{label:'W3',title:'Lengthen',body:'Build one walk toward 20–30 minutes; keep breaking up sitting.'},{label:'★',title:'Sustain',body:'Anchor walks to routines so they outlast the 21 days.'}],
+      lowCost:'No gym or gear needed — just comfortable footwear and a safe route.',family:'Make it a daily family or neighbour walk; turn it into a shared streak.',redFlags:'Chest pain, calf pain with swelling, or fainting on exertion — stop and seek assessment.'},
+    {icon:'🩸',tag:'30-DAY PLAN',title:'30-Day Prediabetes Prevention',benefit:'May lower progression risk',who:'Adults at higher risk or with prediabetes wanting a structured month.',consult:'Diagnosed diabetes, pregnancy, or symptoms — get a clinician-directed plan.',readHref:'Article.dc.html?slug=diabetes-prevention-india',
+      steps:[{label:'W1',title:'Measure',body:'Record waist; arrange fasting glucose/HbA1c if due.'},{label:'W2',title:'Move',body:'Build toward 150+ min/week; break up long sitting; walk after meals.'},{label:'W3',title:'Plate',body:'Shift to the Orthobiosis Plate; cut sugary drinks.'},{label:'W4',title:'Sustain',body:'Lock in 2–3 changes; recheck progress with your clinician.'}],
+      lowCost:'Built on normal Indian foods and free walking — no supplements or special products.',family:'Cook the balanced plate for the whole household; share the movement goal.',redFlags:'Excess thirst, urination, weight loss or blurred vision — get tested promptly.'},
+    {icon:'👪',tag:'30-DAY RESET',title:'30-Day Family Health Reset',benefit:'May build shared habits',who:'Households wanting to make the home environment healthier together.',consult:'Any member with a medical condition needing individualised guidance.',readHref:'Article.dc.html?slug=prevention-not-willpower',
+      steps:[{label:'W1',title:'Captain & audit',body:'Pick a Family Health Captain; audit salt/sugar/oil and screen habits.'},{label:'W2',title:'Plate & water',body:'Adopt the balanced plate; swap sugary drinks for water/chaas.'},{label:'W3',title:'Move & sleep',body:'Daily family walk; agree a digital sunset and bedtimes.'},{label:'W4',title:'Screening & file',body:'Check who is due for BP/glucose; build a family health file.'}],
+      lowCost:'Shared cooking and walking reduce cost; an audit often cuts spending on snacks.',family:'This protocol IS the family version — assign roles and hold a weekly 10-minute health meeting.',redFlags:'Any member with red-flag symptoms (chest pain, breathlessness, bleeding) — seek care immediately.'},
+    {icon:'🔥',tag:'SEASONAL',title:'Heatwave Protection Plan',benefit:'May reduce heat-illness risk',who:'Households during heat season, especially with elderly, children or outdoor workers.',consult:'Anyone with heart, kidney disease or on diuretics — ask about hydration limits.',readHref:'Article.dc.html?slug=heatwave-protection',
+      steps:[{label:'AM',title:'Plan the day',body:'Schedule any hard work/exercise for early morning or evening.'},{label:'DAY',title:'Hydrate & shade',body:'Drink water ahead of thirst; stay in shade/cool indoors at peak heat.'},{label:'CHECK',title:'Protect the vulnerable',body:'Check on elderly/isolated people daily; never leave anyone in a parked vehicle.'},{label:'PM',title:'Cool down',body:'Cool showers, light clothing, fans/cooling; watch for heat-illness signs.'}],
+      lowCost:'Shade, water, light clothing and rescheduling cost nothing.',family:'Assign someone to check vulnerable relatives daily; keep ORS at home.',redFlags:'Confusion, fainting, very high temperature, or seizures — cool the person and call emergency services.'},
+    {icon:'🌧️',tag:'SEASONAL',title:'Monsoon Prevention Plan',benefit:'May reduce infection risk',who:'Households during monsoon facing mosquito- and water-borne disease risk.',consult:'Diabetes (foot care), pregnancy, or any high fever — seek timely assessment.',readHref:'Article.dc.html?slug=monsoon-prevention',
+      steps:[{label:'D1',title:'Clear breeding sites',body:'Empty/cover standing water in coolers, pots, containers weekly.'},{label:'D2',title:'Water safety',body:'Drink safe/treated water; store covered; wash hands with soap.'},{label:'D3',title:'Food hygiene',body:'Eat freshly cooked hot food; avoid exposed cut fruit/street food.'},{label:'ONGOING',title:'Protect & watch',body:'Use repellent/nets; keep feet dry; don’t ignore early fever.'}],
+      lowCost:'Prevention basics are low-cost and protect the whole household.',family:'Do a weekly home check for standing water together; keep ORS and a thermometer.',redFlags:'High fever with severe headache, bleeding, breathing difficulty, or dehydration — seek urgent care.'}
+  ];
+  componentDidMount(){let t=null;try{t=localStorage.getItem('ortho-theme');}catch(e){}{const h=new Date().getHours();t=h<11?'morning':h<16?'afternoon':h<20?'evening':'night';}this.applyTheme(t);}
+  applyTheme(t){const v=this.themes[t];if(!v)return;const r=document.documentElement;Object.entries(v).forEach(([k,val])=>r.style.setProperty(k,val));try{localStorage.setItem('ortho-theme',t);}catch(e){}this.setState({theme:t});}
+  renderVals(){
+    const theme=this.state.theme, ai=this.state.active;
+    const clockModes=['morning','afternoon','evening','night'].map(k=>({glyph:this.clockGlyphs[k],title:this.clockTitles[k],onClick:()=>this.applyTheme(k),style:`border:none;cursor:pointer;width:30px;height:30px;border-radius:999px;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:inherit;transition:.2s;`+(theme===k?`background:var(--accent,#C8A24A);color:#04101E;`:`background:transparent;color:#9FB3C8;`)}));
+    const protoList=this.protocols.map((p,i)=>({icon:p.icon,title:p.title,tag:p.tag,onClick:()=>this.setState({active:i}),style:`display:flex;align-items:center;gap:10px;border:none;cursor:pointer;border-radius:13px;padding:12px 12px;font-family:inherit;transition:.18s;`+(i===ai?`background:#061A33;color:#fff;`:`background:transparent;color:#334155;`)}));
+    return { clockModes, protoList, active:this.protocols[ai] };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  *{box-sizing:border-box;}
+  @media (max-width:820px){
+    [style*="grid-template-columns"]{grid-template-columns:1fr !important;}
+    [style*="display: grid"]{gap:14px !important;}
+    h1{font-size:clamp(28px,7.6vw,42px) !important;line-height:1.1 !important;}
+    h2{font-size:clamp(23px,5.6vw,32px) !important;line-height:1.16 !important;}
+    section{padding-left:18px !important;padding-right:18px !important;}
+    aside{display:none !important;}
+    header nav{flex-wrap:wrap !important;gap:10px !important;padding:10px 14px !important;}
+    header nav > div[style*="flex: 1"]{order:3 !important;flex-basis:100% !important;min-width:100% !important;overflow-x:auto !important;gap:18px !important;margin-left:0 !important;}
+    header nav > div[style*="flex: 1"] > a{white-space:nowrap !important;}
+    [style*="padding: 48px"],[style*="padding: 44px"],[style*="padding: 52px"],[style*="padding: 46px"],[style*="padding: 56px"],[style*="padding: 30px 32px"]{padding:24px !important;}
+    main{padding-left:0 !important;padding-right:0 !important;}
+  }
+  body{margin:0;background:#061A33;}
+  ::selection{background:rgba(200,162,74,.3);}
+  a{text-decoration:none;}
+  html{scroll-behavior:smooth;}
+  .prose p{font-size:17.5px;line-height:1.75;color:#2A3A4F;margin:0 0 20px;}
+  .prose h2{font-family:'Literata',serif;font-weight:600;font-size:30px;line-height:1.18;color:#0F172A;margin:52px 0 18px;letter-spacing:-.01em;scroll-margin-top:90px;}
+  .prose h3{font-family:'Literata',serif;font-weight:600;font-size:21px;color:#0F172A;margin:34px 0 12px;}
+  .prose strong{color:#0F172A;font-weight:600;}
+  .prose em{color:#7A5B12;}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
+</style>
+</helmet>
+
+<div style="font-family:'IBM Plex Sans',system-ui,sans-serif;background:#fff;color:#0F172A;overflow-x:hidden;">
+  <!-- reading progress -->
+  <div style="position:fixed;top:0;left:0;height:3px;width:{{ progress }};background:var(--accent,#C8A24A);z-index:60;transition:width .1s linear;"></div>
+
+  <div style="background:#04101E;color:#9FB3C8;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 20px;">Educational preventive-health information &nbsp;·&nbsp; Not a medical consultation &nbsp;·&nbsp; Always consult a qualified clinician</div>
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(6,26,51,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,162,74,.18);">
+    <nav style="max-width:1280px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px;">
+      <a href="Orthobiosis Home.dc.html" style="display:flex;align-items:center;gap:11px;flex:none;">
+        <img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:34px;height:34px;border-radius:9px;object-fit:cover;display:block;flex:none;" />
+        <span style="font-family:'Literata',serif;font-weight:600;font-size:19px;color:#fff;">Orthobiosis</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:26px;margin-left:8px;flex:1;">
+        <a href="Start Here.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Start Here</a>
+        <a href="The 12 Pillars.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">The 12 Pillars</a>
+        <a href="Knowledge Library.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Library</a>
+        <a href="Tools.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Tools</a>
+        <a href="The Second Brain.dc.html" style="color:var(--accent-soft,#E3C878);font-size:14.5px;font-weight:600;">Research</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:4px;flex:none;">
+        <sc-for list="{{ clockModes }}" as="m" hint-placeholder-count="4"><button onClick="{{ m.onClick }}" title="{{ m.title }}" style="{{ m.style }}">{{ m.glyph }}</button></sc-for>
+      </div>
+      <a href="Orthobiosis Index.dc.html" style="flex:none;background:var(--accent,#C8A24A);color:#04101E;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;">Right Living Check</a>
+    </nav>
+  </header>
+
+  <!-- ARTICLE HERO -->
+  <section style="background:linear-gradient(165deg,var(--hero-a,#0c2a52),var(--hero-b,#061A33) 70%,#04101E);color:#fff;padding:60px 28px 56px;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse 45% 60% at 82% 25%,var(--glow,rgba(200,162,74,.18)),transparent 70%);"></div>
+    <div style="position:relative;max-width:860px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.06em;">
+        <a href="Knowledge Library.dc.html" style="color:var(--accent-soft,#E3C878);">LIBRARY</a><span style="color:#5E748C;">/</span><span style="color:#9FB3C8;">MICROBIOME · CORNERSTONE</span>
+      </div>
+      <h1 style="font-family:'Literata',serif;font-weight:600;font-size:46px;line-height:1.12;letter-spacing:-.015em;margin:0 0 22px;text-wrap:balance;">The Second Brain: How the Gut, Microbiome &amp; Daily Living Shape Preventive Health</h1>
+      <p style="font-size:19px;line-height:1.55;color:#B8C7D9;max-width:680px;font-weight:300;margin:0 0 30px;">Inside your intestine lives an ecosystem that helps digest food, train immunity, produce metabolic signals and even talk to your brain. Here is what the evidence supports — and, just as importantly, what it does not.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px;color:#9FB3C8;">
+        <div style="display:flex;align-items:center;gap:10px;"><span style="width:36px;height:36px;border-radius:50%;background:rgba(200,162,74,.2);display:flex;align-items:center;justify-content:center;font-size:15px;">🩺</span><div><div style="color:#E6EEF6;font-weight:600;">Reviewed by the Orthobiosis editorial board</div><div>Longevity physician · Community medicine specialist</div></div></div>
+        <div style="display:flex;gap:18px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;"><span>↻ Last reviewed Jun 2026</span><span>· 14 min read</span><span>· ~1,900 words</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BODY -->
+  <div style="max-width:1180px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:230px 1fr;gap:48px;">
+    <!-- TOC -->
+    <aside style="padding-top:48px;">
+      <div style="position:sticky;top:92px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#94A3B8;margin-bottom:16px;">On this page</div>
+        <sc-for list="{{ toc }}" as="t" hint-placeholder-count="8"><a href="{{ t.href }}" style="display:block;font-size:13.5px;line-height:1.4;color:#52617A;padding:7px 0;border-left:2px solid #E2E8F0;padding-left:14px;margin-left:-2px;" style-hover="color:#C8A24A;border-color:#C8A24A;">{{ t.label }}</a></sc-for>
+        <div style="margin-top:24px;display:flex;flex-direction:column;gap:8px;">
+          <button style="background:#061A33;color:#fff;border:none;cursor:pointer;font-family:inherit;font-size:13px;font-weight:500;padding:10px 14px;border-radius:10px;display:flex;align-items:center;gap:8px;justify-content:center;">⤓ Printable checklist</button>
+          <button style="background:#fff;color:#475569;border:1px solid #D5E0EA;cursor:pointer;font-family:inherit;font-size:13px;font-weight:500;padding:10px 14px;border-radius:10px;">↗ Share guide</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- main -->
+    <main style="padding:48px 0 80px;max-width:720px;">
+      <!-- disclaimer -->
+      <div style="display:flex;gap:14px;background:#EAF2F8;border:1px solid #D3E2EF;border-left:4px solid #3B82C4;border-radius:12px;padding:18px 20px;margin-bottom:34px;">
+        <span style="font-size:18px;">ℹ️</span>
+        <div style="font-size:14px;line-height:1.6;color:#33475F;">This guide is educational preventive-health information, not medical advice. It does not diagnose or treat any condition. For digestive symptoms, weight loss, blood in stool, or any concern, consult a qualified clinician.</div>
+      </div>
+
+      <!-- LAYER 1: TL;DR -->
+      <div style="background:linear-gradient(160deg,#FEF9EE,#FCF3DF);border:1px solid #F0E2C0;border-radius:18px;padding:30px 32px;margin-bottom:44px;">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+          <span style="background:#C8A24A;color:#04101E;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:5px 11px;border-radius:6px;font-family:'IBM Plex Mono',monospace;">LAYER 1 · TL;DR</span>
+          <span style="font-size:13px;color:#92400E;font-weight:500;">The 60-second protocol</span>
+        </div>
+        <p style="font-size:16.5px;line-height:1.65;color:#3A2E12;margin:0 0 18px;"><strong style="color:#3A2E12;">What this is:</strong> a practical, mechanism-first look at gut health — the microbiome, the gut barrier, fibre and the gut-brain axis — and how everyday living shapes it.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <div style="background:rgba(255,255,255,.6);border-radius:12px;padding:16px 18px;"><div style="font-size:12px;font-weight:700;color:#15803D;letter-spacing:.05em;margin-bottom:8px;">DO TODAY</div><div style="font-size:14px;line-height:1.55;color:#3A4A30;">Add one new plant type to a meal. Aim, over weeks, for ~30 different plants a week. Drink water; move after meals.</div></div>
+          <div style="background:rgba(255,255,255,.6);border-radius:12px;padding:16px 18px;"><div style="font-size:12px;font-weight:700;color:#B91C1C;letter-spacing:.05em;margin-bottom:8px;">AVOID</div><div style="font-size:14px;line-height:1.55;color:#4A3030;">Chasing expensive microbiome tests, “gut-cleanse” products and probiotic megadoses sold as cures. Most are unproven.</div></div>
+        </div>
+        <div style="margin-top:16px;font-size:13.5px;color:#92400E;display:flex;gap:8px;"><span>⚕</span><span><strong style="color:#7A5B12;">Consult a doctor if:</strong> you have persistent change in bowel habit, unintentional weight loss, blood in stool, severe or recurring abdominal pain, or symptoms after a course of antibiotics.</span></div>
+      </div>
+
+      <!-- LAYER 2 label -->
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+        <span style="background:#061A33;color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:5px 11px;border-radius:6px;font-family:'IBM Plex Mono',monospace;">LAYER 2</span>
+        <span style="font-size:14px;color:#64748B;font-weight:500;">The deep clinical dive</span>
+      </div>
+
+      <article class="prose">
+        <h2 id="why">Why the gut matters in Orthobiosis</h2>
+        <p>The gut is not a passive tube. It hosts trillions of microorganisms — collectively the <strong>gut microbiome</strong> — that ferment the fibre we cannot digest, help train the immune system, synthesise certain vitamins, and produce small molecules that circulate through the body. Because daily food, movement, sleep and stress all influence this ecosystem, the gut is a natural meeting point for almost every pillar of right living.</p>
+        <p>For preventive health, the gut matters in three practical ways: it shapes how we extract and respond to nutrients, it forms part of the body's largest immune interface, and it is in constant two-way conversation with the brain. None of this means the gut is a magic switch for health — but it does mean that ordinary, affordable habits have a real biological footprint.</p>
+
+        <h2 id="metchnikoff">Metchnikoff and the historical roots of right living</h2>
+        <p>The word <em>orthobiosis</em> — “right living” — was popularised by the Nobel laureate <strong>Élie Metchnikoff</strong> in the early twentieth century. Fascinated by ageing and the bacteria of the gut, he argued that how we live, including what we ferment and eat, could influence the trajectory of health across a lifetime. His specific theories about fermented milk and longevity were ahead of the evidence of his time, and some were later overturned. But his central instinct — that the gut and daily habits are bound up with healthy ageing — anticipated a century of microbiome science. We honour the instinct while holding the claims to modern evidence.</p>
+
+        <h2 id="barrier">The gut barrier, explained simply</h2>
+        <p>The lining of the intestine is a single layer of cells, sealed together by tight junctions and covered by a protective mucus layer. This <strong>gut barrier</strong> performs a delicate job: absorbing nutrients and water while keeping microbes and their by-products from crossing freely into the body. A healthy barrier, a well-fed mucus layer and a diverse microbial community tend to support one another.</p>
+        <p>You will see the phrase “leaky gut” online, often attached to products. It is true that barrier function can be altered in certain illnesses. It is <strong>not</strong> true that a vague “leaky gut” explains most everyday symptoms, or that supplements reliably “seal” it. Treat strong claims here as <em>emerging or unproven</em> unless they come from high-quality clinical evidence.</p>
+
+        <h2 id="diversity">Microbiome diversity — and what it does not mean</h2>
+        <p>Researchers often find that greater microbial <strong>diversity</strong> is associated with markers of good health, and that dietary fibre diversity supports it. That association is genuinely interesting. But “more diverse” is not a number you need to chase, buy or test. There is no single “ideal” microbiome, profiles vary widely between healthy people and populations, and commercial microbiome tests cannot yet tell most individuals what to do clinically.</p>
+        <p>The useful, evidence-aligned takeaway is humble: <strong>eat a wide range of plants over time, and the rest tends to follow.</strong> You do not need to know your exact species to benefit from feeding them well.</p>
+
+        <h2 id="fibre">Fibre, fermentation and short-chain fatty acids</h2>
+        <p>Here the science is on firmer ground. When gut microbes ferment certain dietary fibres, they produce <strong>short-chain fatty acids (SCFAs)</strong> such as butyrate, propionate and acetate. Butyrate is a preferred fuel for the cells lining the colon; SCFAs are also studied for roles in satiety signalling, metabolic regulation and immune balance. This is one plausible mechanism behind a long-standing, guideline-backed message: <strong>diets rich in fibre and whole foods are associated with lower risk of several chronic diseases.</strong></p>
+        <p>Practically, this means variety beats any single “superfood”: whole grains and millets, legumes and dals, vegetables, fruit, nuts and seeds each feed different microbes. Increase fibre gradually and with enough water, since a sudden jump can cause bloating.</p>
+
+        <h2 id="gutbrain">The gut-brain axis and mood signalling</h2>
+        <p>The gut and brain communicate constantly through the nervous system, immune signalling and microbial metabolites — the so-called <strong>gut-brain axis</strong>. This is why stress can change digestion and why the gut is sometimes called a “second brain.” It is an active, fascinating field. It is also one where popular claims race ahead of the data: at present, the human evidence is strongest for general patterns (fibre-rich diets, overall lifestyle) rather than for any specific food or strain reliably changing mood.</p>
+
+        <h2 id="psychobiotics">Psychobiotics: promising, not magic</h2>
+        <p>“Psychobiotics” — probiotics proposed to benefit mental health — are an area of legitimate research and genuine excitement. But the honest summary today is that evidence in humans is <em>early and mixed</em>. No probiotic should be sold or taken as a treatment for depression, anxiety or any mental-health condition. If you are struggling, the right step is professional support, not a supplement aisle.</p>
+
+        <h2 id="hygiene">Food and water hygiene: the unglamorous foundation</h2>
+        <p>Before any talk of optimisation, the largest gut-health wins for many people are basic: safe water, clean food handling, handwashing, and avoiding spoiled or unsafe food. Preventing an episode of foodborne illness protects the gut barrier and microbiome far more reliably than any trendy product. In community-medicine terms, hygiene and sanitation are upstream determinants — they need systems, not just individual effort.</p>
+
+        <h2 id="india">The Indian diet context</h2>
+        <p>Indian food traditions already contain much of what the evidence favours: a diversity of dals and legumes, whole grains and millets, vegetables, spices, and fermented foods such as idli, dosa batter, dhokla, kanji and curd. The practical right-living moves are usually small and low-cost — add an extra vegetable or dal, choose whole grains and millets more often, keep fermented foods as part of a varied diet (prepared hygienically), and go easy on ultra-processed snacks rather than buying anything new.</p>
+      </article>
+
+      <!-- LAYER 3: protocol -->
+      <div style="margin:48px 0;background:#F4F8FB;border:1px solid #DCE7F0;border-radius:18px;padding:32px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+          <span style="background:#2EAD7A;color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:5px 11px;border-radius:6px;font-family:'IBM Plex Mono',monospace;">LAYER 3 · IMPLEMENT</span>
+          <span style="font-family:'Literata',serif;font-size:22px;font-weight:600;color:#0F172A;">The 7-Day Second Brain protocol</span>
+        </div>
+        <sc-for list="{{ protocol }}" as="d" hint-placeholder-count="7">
+          <div style="display:flex;gap:16px;padding:14px 0;border-bottom:1px solid #E6EDF3;">
+            <span style="width:42px;height:42px;border-radius:11px;background:#061A33;color:#E3C878;font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none;">{{ d.day }}</span>
+            <div><div style="font-weight:600;font-size:15.5px;color:#0F172A;margin-bottom:3px;">{{ d.title }}</div><div style="font-size:14px;line-height:1.55;color:#52617A;">{{ d.body }}</div></div>
+          </div>
+        </sc-for>
+        <div style="font-size:13px;color:#64748B;margin-top:16px;display:flex;gap:8px;"><span>💡</span><span>Low-cost adaptation: nothing here requires a purchase. Family version: cook one extra vegetable or dal for the whole household and share the plant-variety goal.</span></div>
+      </div>
+
+      <!-- MYTH VS FACT -->
+      <h2 class="prose" id="myth" style="font-family:'Literata',serif;font-weight:600;font-size:30px;color:#0F172A;margin:48px 0 18px;scroll-margin-top:90px;">Myth vs fact</h2>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:40px;">
+        <sc-for list="{{ myths }}" as="m" hint-placeholder-count="4">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#E2E8F0;border:1px solid #E2E8F0;border-radius:14px;overflow:hidden;">
+            <div style="background:#FDF2F2;padding:18px 20px;"><div style="font-size:11.5px;font-weight:700;color:#B91C1C;letter-spacing:.05em;margin-bottom:7px;">✕ MYTH</div><div style="font-size:14px;line-height:1.5;color:#5A3838;">{{ m.myth }}</div></div>
+            <div style="background:#F1FAF5;padding:18px 20px;"><div style="font-size:11.5px;font-weight:700;color:#15803D;letter-spacing:.05em;margin-bottom:7px;">✓ FACT</div><div style="font-size:14px;line-height:1.5;color:#2F4A39;">{{ m.fact }}</div></div>
+          </div>
+        </sc-for>
+      </div>
+
+      <!-- COMMUNITY MEDICINE TABS -->
+      <div style="background:#061A33;border-radius:18px;padding:30px 32px;margin-bottom:44px;color:#fff;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent,#C8A24A);margin-bottom:16px;">Community Medicine Mode</div>
+        <div style="display:flex;gap:6px;background:rgba(255,255,255,.06);border-radius:12px;padding:5px;margin-bottom:22px;">
+          <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3"><button onClick="{{ t.onClick }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+        </div>
+        <sc-for list="{{ tabPoints }}" as="p" hint-placeholder-count="5">
+          <div style="display:flex;gap:11px;font-size:14.5px;line-height:1.5;color:#C6D4E2;margin-bottom:11px;"><span style="color:var(--accent,#C8A24A);flex:none;">—</span><span>{{ p }}</span></div>
+        </sc-for>
+      </div>
+
+      <!-- RED FLAG -->
+      <div style="display:flex;gap:14px;background:#FDECEC;border:1px solid #F5C6C6;border-left:4px solid #DC2626;border-radius:12px;padding:20px 22px;margin-bottom:44px;">
+        <span style="font-size:20px;">🚩</span>
+        <div><div style="font-weight:700;color:#B91C1C;font-size:15px;margin-bottom:8px;">Red flags — see a doctor promptly</div><div style="font-size:14px;line-height:1.6;color:#5A3838;">Blood in stool or black stools · unintentional weight loss · persistent change in bowel habit lasting weeks · severe or worsening abdominal pain · difficulty swallowing · fever with diarrhoea · symptoms in pregnancy, in young children, or in people with chronic illness. These need clinical assessment, not lifestyle self-management alone.</div></div>
+      </div>
+
+      <!-- REFERENCES -->
+      <h2 class="prose" id="refs" style="font-family:'Literata',serif;font-weight:600;font-size:30px;color:#0F172A;margin:0 0 18px;scroll-margin-top:90px;">References &amp; source hierarchy</h2>
+      <p style="font-size:14px;color:#64748B;line-height:1.6;margin:0 0 14px;">Prepared from guideline bodies and high-quality reviews. This is demonstration editorial content; in production each claim links to a specific citation.</p>
+      <ol style="margin:0 0 44px;padding-left:22px;color:#52617A;font-size:14px;line-height:1.85;">
+        <sc-for list="{{ refs }}" as="r" hint-placeholder-count="6"><li style="margin-bottom:4px;">{{ r }}</li></sc-for>
+      </ol>
+
+      <!-- RELATED -->
+      <div style="border-top:1px solid #E2E8F0;padding-top:32px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#94A3B8;margin-bottom:18px;">Related Orthobiosis guides</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;">
+          <sc-for list="{{ related }}" as="r" hint-placeholder-count="3"><a href="Knowledge Library.dc.html" style="display:block;border:1px solid #E4ECF3;border-radius:14px;padding:20px;background:#fff;" style-hover="border-color:#C8A24A;"><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#C8A24A;margin-bottom:8px;">{{ r.cat }}</div><div style="font-family:'Literata',serif;font-size:17px;font-weight:600;line-height:1.25;color:#0F172A;">{{ r.title }}</div></a></sc-for>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer style="background:#04101E;color:#9FB3C8;padding:56px 28px;text-align:center;">
+    <div style="max-width:760px;margin:0 auto;">
+      <div style="display:flex;align-items:center;justify-content:center;gap:11px;margin-bottom:18px;"><img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:30px;height:30px;border-radius:8px;object-fit:cover;display:block;" /><span style="font-family:'Literata',serif;font-weight:600;font-size:18px;color:#fff;">Orthobiosis</span></div>
+      <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:22px;font-size:14px;"><a href="Orthobiosis Home.dc.html" style="color:#9FB3C8;">Home</a><a href="The 12 Pillars.dc.html" style="color:#9FB3C8;">Pillars</a><a href="Knowledge Library.dc.html" style="color:#9FB3C8;">Library</a><a href="Tools.dc.html" style="color:#9FB3C8;">Tools</a><a href="Orthobiosis Index.dc.html" style="color:#9FB3C8;">Index</a></div>
+      <div style="font-size:12.5px;color:#5E748C;line-height:1.6;">Educational preventive-health information, not a substitute for professional medical advice, diagnosis or treatment. © 2026 Orthobiosis.com</div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state={theme:'morning',progress:'0%',tab:0};
+  themes={morning:{'--hero-a':'#0c2a52','--hero-b':'#061A33','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(110,200,180,.16)'},afternoon:{'--hero-a':'#08213f','--hero-b':'#04101E','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(200,162,74,.20)'},evening:{'--hero-a':'#0a1626','--hero-b':'#04101E','--accent':'#F2B84B','--accent-soft':'#F6CE7E','--glow':'rgba(242,184,75,.22)'},night:{'--hero-a':'#050d18','--hero-b':'#020A14','--accent':'#F2B84B','--accent-soft':'#E8B968','--glow':'rgba(242,184,75,.14)'}};
+  clockGlyphs={morning:'☀',afternoon:'◐',evening:'☾',night:'★'};
+  clockTitles={morning:'Morning mode',afternoon:'Afternoon mode',evening:'Evening mode',night:'Night mode'};
+  toc=[{label:'Why the gut matters',href:'#why'},{label:'Metchnikoff & right living',href:'#metchnikoff'},{label:'The gut barrier',href:'#barrier'},{label:'Microbiome diversity',href:'#diversity'},{label:'Fibre, fermentation, SCFAs',href:'#fibre'},{label:'The gut-brain axis',href:'#gutbrain'},{label:'Psychobiotics',href:'#psychobiotics'},{label:'Food & water hygiene',href:'#hygiene'},{label:'Indian diet context',href:'#india'},{label:'Myth vs fact',href:'#myth'},{label:'References',href:'#refs'}];
+  protocol=[
+    {day:'D1',title:'Count your plants',body:'Tally how many different plant foods you ate today. This is your baseline — no change needed yet.'},
+    {day:'D2',title:'Add one new plant',body:'Introduce one plant you don\u2019t usually eat — a different dal, vegetable, fruit, nut or seed.'},
+    {day:'D3',title:'Choose a whole grain',body:'Swap one refined grain for a whole grain or millet at one meal. Add water as fibre rises.'},
+    {day:'D4',title:'Move after a meal',body:'Take a 10-minute walk after your largest meal to support digestion and glucose handling.'},
+    {day:'D5',title:'Include a fermented food',body:'Add a hygienically prepared fermented food (curd, idli, kanji) as part of a varied day.'},
+    {day:'D6',title:'Hydration & rhythm',body:'Prioritise water over sugary drinks; keep meal timing reasonably consistent.'},
+    {day:'D7',title:'Review & sustain',body:'Recount your plant variety. Pick the two changes that felt easiest and keep them going.'}
+  ];
+  myths=[
+    {myth:'A microbiome test will tell me exactly what to eat.',fact:'Current consumer tests cannot reliably guide individual diet decisions. Eat varied plants instead.'},
+    {myth:'Probiotic supplements cure anxiety and depression.',fact:'Human evidence is early and mixed. Mental-health concerns need professional support, not supplements.'},
+    {myth:'I need a “gut cleanse” or detox to reset my gut.',fact:'The body has its own clearance systems. Cleanse products are unproven and can cause harm.'},
+    {myth:'More probiotics is always better.',fact:'Benefits are strain- and context-specific. Megadosing is not supported and is not a treatment.'}
+  ];
+  tabsData=[
+    {label:'For the public',points:['Eat a wide variety of plants over time rather than chasing one “superfood”.','Increase fibre gradually, with enough water, to avoid bloating.','Keep fermented foods as part of a varied, hygienically prepared diet.','Be sceptical of microbiome tests, cleanses and probiotic “cures”.','See a doctor for red-flag symptoms rather than self-treating.']},
+    {label:'For doctors',points:['Counsel on fibre diversity and whole-food patterns; set gradual, realistic targets.','Note antibiotic stewardship and sensible post-antibiotic food habits.','Screen for red flags (bleeding, weight loss, altered habit) before reassurance.','Avoid endorsing unvalidated microbiome testing or probiotic treatment claims.','Frame gut health within overall cardiometabolic risk, not in isolation.']},
+    {label:'For public health',points:['Level: primordial & primary prevention via food environment and sanitation.','Target population: households, schools, hostels, and food-handling workers.','IEC/BCC message: “Eat many plants; wash hands; safe water; varied dals & millets.”','Behaviour-change angle: small, low-cost additions beat restrictive messaging.','Field steps: hygiene drives, kitchen-garden promotion, ASHA/ANM talk points.']}
+  ];
+  refs=['World Health Organization. Healthy diet — fact sheet and guidance.','ICMR-NIN. Dietary Guidelines for Indians.','Cochrane reviews on dietary fibre and gastrointestinal outcomes.','Reviews on short-chain fatty acids and host metabolism (peer-reviewed).','Consensus statements on the gut-brain axis and microbiota (current literature).','FSSAI guidance on food safety and hygiene.'];
+  related=[{cat:'MICROBIOME',title:'Short-Chain Fatty Acids explained'},{cat:'NUTRITION',title:'Fibre & gut health basics'},{cat:'MICROBIOME',title:'Fermented foods in Indian diets'}];
+  onScroll=()=>{const el=document.scrollingElement||document.documentElement;const max=el.scrollHeight-el.clientHeight;const p=max>0?Math.min(100,Math.max(0,(el.scrollTop/max)*100)):0;this.setState({progress:p.toFixed(1)+'%'});};
+  componentDidMount(){let t=null;try{t=localStorage.getItem('ortho-theme');}catch(e){}{const h=new Date().getHours();t=h<11?'morning':h<16?'afternoon':h<20?'evening':'night';}this.applyTheme(t);window.addEventListener('scroll',this.onScroll,{passive:true});this.onScroll();}
+  componentWillUnmount(){window.removeEventListener('scroll',this.onScroll);}
+  applyTheme(t){const v=this.themes[t];if(!v)return;const r=document.documentElement;Object.entries(v).forEach(([k,val])=>r.style.setProperty(k,val));try{localStorage.setItem('ortho-theme',t);}catch(e){}this.setState({theme:t});}
+  renderVals(){
+    const theme=this.state.theme, ti=this.state.tab;
+    const clockModes=['morning','afternoon','evening','night'].map(k=>({glyph:this.clockGlyphs[k],title:this.clockTitles[k],onClick:()=>this.applyTheme(k),style:`border:none;cursor:pointer;width:30px;height:30px;border-radius:999px;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:inherit;transition:.2s;`+(theme===k?`background:var(--accent,#C8A24A);color:#04101E;`:`background:transparent;color:#9FB3C8;`)}));
+    const tabs=this.tabsData.map((t,i)=>({label:t.label,onClick:()=>this.setState({tab:i}),style:`flex:1;border:none;cursor:pointer;font-family:inherit;font-size:13.5px;font-weight:600;padding:10px;border-radius:9px;transition:.18s;`+(i===ti?`background:var(--accent,#C8A24A);color:#04101E;`:`background:transparent;color:#9FB3C8;`)}));
+    return { clockModes, progress:this.state.progress, toc:this.toc, protocol:this.protocol, myths:this.myths, tabs, tabPoints:this.tabsData[ti].points, refs:this.refs, related:this.related };
+  }
+}
+</script>
+</body>
+</html>

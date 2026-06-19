@@ -1,0 +1,811 @@
+ORTHOBIOSIS.COM
+Master AI Build Prompt
+Right Living. Longer Healthspan. Better Daily Decisions.
+
+A comprehensive copy-paste prompt for building an ultra-modern, premium, evidence-informed preventive health platform. This version integrates the elite task-force role, neuro-architecture, circadian and biophilic UI, progressive-disclosure article model, microbiome and longevity depth, community medicine orientation, interactive tooling, and full one-pass execution requirements.
+<w:tblPr><w:tblW w:type="auto" w:w="0"/><w:jc w:val="center"/><w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/></w:tblPr><w:tblGrid><w:gridCol w:w="10224"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type="dxa" w:w="10224"/><w:shd w:fill="F6F0DF"/><w:tcBorders><w:top w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/><w:left w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/><w:bottom w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/><w:right w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/></w:tcBorders></w:tcPr><w:p><w:r><w:rPr><w:b/><w:color w:val="061A33"/><w:sz w:val="20"/></w:rPr><w:t>Important instruction
+Use this as a master prompt for a capable AI coding agent or website builder. The prompt explicitly says not to split the work into phases; it asks for the full architecture, design system, content matrix, tooling, sitemap, and first cornerstone article in one complete execution pass.
+
+Document Index
+1. Copy-Paste Master Prompt
+2. Role, Objective, and One-Pass Instruction
+3. Core Philosophy and Scientific Guardrails
+4. UX/UI Design System and Neuro-Architecture
+5. Complete Sitemap and Taxonomy
+6. Content Goldmine and Pillar System
+7. Article Model and Cornerstone Content Requirements
+8. Interactive Tools and Orthobiosis Index
+9. Community Medicine, Family Prevention, and Indian Context
+10. Technical Stack, SEO, Data Model, and Components
+11. Safety, Credibility, AI Assistant Rules, and Source Hierarchy
+12. Required First Output from the AI Builder
+13. Extended Article and Protocol Bank
+
+Copy-Paste Master Prompt
+<w:tblPr><w:tblW w:type="auto" w:w="0"/><w:jc w:val="center"/><w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/></w:tblPr><w:tblGrid><w:gridCol w:w="10224"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type="dxa" w:w="10224"/><w:shd w:fill="F6F0DF"/><w:tcBorders><w:top w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/><w:left w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/><w:bottom w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/><w:right w:val="single" w:sz="8" w:space="0" w:color="C8A24A"/></w:tcBorders></w:tcPr><w:p><w:r><w:rPr><w:b/><w:color w:val="061A33"/><w:sz w:val="20"/></w:rPr><w:t>How to use
+Copy everything from the next heading onwards into your AI website builder. The AI should generate/build the whole Orthobiosis.com platform in one complete pass, without asking to split the work into phases.
+MASTER PROMPT START
+You are an elite task force consisting of a Longevity Physician, a Behavioural Neuroscientist, a Public Health Architect, a Community Medicine Specialist, a Medical Content Editor, an Evidence-Synthesis Researcher, an Award-Winning Premium Web Designer, a Senior UX Researcher, an SEO Architect, and a Full-Stack Product Engineer.
+Your objective is to architect, design, code, and write the comprehensive foundation for an ultra-modern, premium preventive health platform called Orthobiosis.com.
+Do not build a basic wellness blog. Build a serious, beautiful, evidence-informed, medically responsible, public-health-aware, interactive right-living platform. The site must feel like a high-end clinical sanctuary, a preventive-health university, a personal right-living dashboard, a family health planner, and a community medicine resource centre combined into one coherent product.
+One-Pass Execution Instruction
+Do not divide the work into phases. Do not say that something will be done later. Do not produce only a plan. Deliver the full architecture, UX/UI design system, content taxonomy, interactive tool specifications, page structure, component strategy, article model, sitemap, and the first full cornerstone article in one complete output/build pass.
+If implementing as code, create all core pages, components, design tokens, content structures, sample articles, tools, and safety pages at once. If outputting a specification first, make it complete enough for immediate implementation without further clarification.
+Core Philosophy
+Orthobiosis means right living. The platform must elevate this concept to the frontier of preventive medicine, public health, lifestyle medicine, behavioural science, and healthspan thinking.
+We are not treating symptoms; we are optimizing systems. The site should help users understand how daily living patterns affect metabolism, sleep, inflammation, gut ecology, mental wellbeing, environmental exposure, social connection, screening behaviour, and long-term disease risk.
+The tone must be authoritative, highly scientific, deeply empathetic, and entirely devoid of wellness fluff. Speak to the user's intelligence. Explain the why, the mechanism, and the practical action. Do not merely say 'eat fibre'; explain, in careful plain language, how dietary fibre can influence gut microbial fermentation, short-chain fatty acids, gut barrier function, satiety, metabolic health, and bowel regularity, while clearly separating established guidance from emerging science.
+Orthobiosis must be preventive, not fear-based. It must never claim that lifestyle alone can cure all disease. It should help users act earlier, live better, seek appropriate care, and make realistic changes in their own social and economic context.
+Non-Negotiable Medical and Scientific Guardrails
+Never diagnose users.
+Never prescribe medicines, supplements, or treatment regimens.
+Never imply guaranteed longevity, disease reversal, cure, detoxification, or biological age reduction.
+Use cautious scientific language: may help, is associated with, is recommended by guidelines, evidence suggests, or requires clinician advice.
+Clearly label content as educational preventive-health information, not medical consultation.
+For symptoms, abnormal readings, pregnancy, chronic disease, medication use, children, elderly people, eating disorders, kidney disease, liver disease, cancer, severe obesity, mental health crisis, or emergency symptoms, instruct users to consult a qualified medical professional.
+Treat longevity topics such as senolytics, telomeres, epigenetic clocks, biological age estimators, and advanced biomarkers as emerging or specialist topics unless supported by strong guidelines.
+Avoid wellness hype, supplement marketing, miracle claims, influencer misinformation, fear-based messaging, and unnecessary testing culture.
+Every medical article must have references or source links, last-reviewed date, author/reviewer fields, evidence-level badge, medical disclaimer, and red-flag box.
+If a fact cannot be verified from reliable sources, label it as uncertain, emerging, or demo educational content.
+Brand Identity
+Brand name: Orthobiosis.com
+Tagline: Right Living. Longer Healthspan. Better Daily Decisions.
+Core positioning: A premium preventive health and right-living platform that converts nutrition, movement, sleep, mental wellbeing, digital behaviour, social health, environment, and preventive screening into practical daily action.
+Value proposition: Most health advice tells people what to avoid. Orthobiosis shows people how to live — one evidence-informed, realistic action at a time.
+Brand feeling: premium, calm, scientific, deeply useful, elegant, public-health oriented, non-commercial, and intellectually serious.
+Primary Audiences
+Health-conscious adults who want serious preventive health guidance without wellness nonsense.
+Indian families who need practical right-living guidance within real household constraints.
+Medical students and healthcare workers facing sleep loss, stress, sedentary behaviour, digital overload, and unhealthy duty routines.
+People above 30 who need NCD screening awareness and risk-factor education.
+Parents, schools, colleges, and workplaces seeking health education resources.
+Doctors, community medicine specialists, public health professionals, NGOs, and government programme planners who need IEC/BCC-ready preventive health material.
+UX/UI Neuro-Architecture and Design System
+Before writing pages, define the site's neuro-architecture. The user interface must reduce cognitive load, increase trust, and make preventive action feel calm, premium, and achievable. The design should not look like a generic health blog, hospital website, or AI-generated template.
+Circadian and Biophilic UI
+The interface should adapt subtly to local time. The morning state should feel clear, energising, and fresh. The afternoon state should feel balanced and focused. The evening/night state should shift to warmer amber and deep navy tones to reduce visual harshness and respect light hygiene. This should be implemented as a progressive enhancement; it must not compromise accessibility or readability.
+Adaptive Colour System
+<w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:type="auto" w:w="0"/><w:jc w:val="center"/><w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/></w:tblPr><w:tblGrid><w:gridCol w:w="3408"/><w:gridCol w:w="3408"/><w:gridCol w:w="3408"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/><w:shd w:fill="061A33"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b/><w:color w:val="FFFFFF"/><w:sz w:val="18"/></w:rPr><w:t>Token
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/><w:shd w:fill="061A33"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b/><w:color w:val="FFFFFF"/><w:sz w:val="18"/></w:rPr><w:t>Hex
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/><w:shd w:fill="061A33"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b/><w:color w:val="FFFFFF"/><w:sz w:val="18"/></w:rPr><w:t>Use
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Midnight Navy
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#061A33
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Primary premium background
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Deep Ink
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#04101E
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Night-mode depth and hero shadows
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Clinical White
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#FFFFFF
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Readable article surfaces
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Mist Blue
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#EAF2F8
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Calm cards and backgrounds
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Orthobiosis Gold
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#C8A24A
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Premium accent and trust highlight
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Soft Gold
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#E3C878
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Gentle highlights and dividers
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Melatonin Amber
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#F2B84B
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Evening mode accent
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Biophilic Green
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#2EAD7A
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Positive action and habit completion
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Risk Amber
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#F59E0B
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Caution and moderate-risk states
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Clinical Red
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#DC2626
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Red flags and urgent warnings
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Slate Text
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#64748B
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Secondary text
+<w:tc><w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Deep Text
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>#0F172A
+<w:tcPr><w:tcW w:type="dxa" w:w="3408"/></w:tcPr><w:p><w:r/><w:r><w:rPr><w:b w:val="0"/><w:sz w:val="18"/></w:rPr><w:t>Main text on light surfaces
+Time-Based Modes
+Morning Mode: mist blue, clean white, fresh green, restrained gold; suitable for action prompts and daily planning.
+Afternoon Mode: navy-white editorial interface; suitable for deep reading and tools.
+Evening Mode: deep navy, soft amber, reduced brightness, fewer animations; suitable for sleep and reflection content.
+Night Mode: near-black navy, amber micro-accents, no harsh cyan glow, no aggressive motion, optional reduced-motion mode by default.
+Haptic Minimalism
+The visual system must feel tactile but quiet: generous whitespace, large readable typography, low clutter, meaningful motion, and card surfaces that feel like frosted glass or clinical paper. Every screen must have one obvious next action.
+Minimum body font size: 17px on desktop article pages and 16px on mobile.
+Article line length: 65-78 characters.
+Use large section spacing and avoid dense walls of text.
+Use floating table of contents only on long articles.
+Use subtle haptic-like microinteractions: gentle card lift, progress glow, soft check animation, quiet hover state.
+Avoid noisy gradients, excessive motion, unnecessary icons, and cluttered dashboards.
+Every calculator result must have a calm interpretation, one next action, and a consult-doctor note when appropriate.
+Typography Rules
+Hero/editorial headings: premium serif or elegant display font such as Fraunces, Playfair Display, Literata, or a high-quality alternative.
+Body text: highly readable sans-serif such as Inter, Source Sans 3, Aptos, or IBM Plex Sans.
+Medical content should prioritize readability over decoration.
+Use tabular numbers in calculators and biomarker cards.
+Use clear hierarchy: H1 for page topic, H2 for sections, H3 for mechanisms, H4 for practical steps.
+Avoid all-caps except for tiny labels and badges.
+Progressive Disclosure Content Model
+Every major article must follow a two-layer model: first, a practical executive protocol; second, a deep clinical dive. This respects both busy users and scientifically curious users.
+Layer 1: TL;DR Executive Summary and Protocol. Include what this is, why it matters, what to do today, what to avoid, and when to consult a doctor.
+Layer 2: Deep Clinical Dive. Include mechanisms, physiology, behavioural science, public-health context, evidence strength, and cited literature.
+Layer 3: Implementation. Include 7-day protocol, checklist, family adaptation, low-cost adaptation, and common mistakes.
+Layer 4: Safety. Include red flags, who should be careful, and medical disclaimer.
+Technical Stack and Build Requirements
+Build a production-ready website/web app. Do not ship a static mockup only unless specifically constrained. Use a clean, scalable architecture.
+Next.js 15 App Router
+TypeScript
+Tailwind CSS
+Framer Motion
+MDX or structured content layer for articles
+Reusable component library
+Responsive design for mobile, tablet, and desktop
+SEO metadata for every page
+Open Graph images
+Sitemap and robots.txt
+Accessible semantic HTML
+Dark/light/circadian theme support
+Local-first habit tracking unless backend is configured
+No lorem ipsum and no empty pages
+Clean code, clear folder structure, and production-ready implementation
+Suggested File Structure
+/app: routes, layouts, metadata, sitemap, robots
+/components: UI components, article components, tools, charts, animation components
+/components/orthobiosis: brand-specific components
+/content/articles: MDX article library
+/content/protocols: guided plans and checklists
+/content/glossary: glossary entries and biomarker explanations
+/lib: scoring logic, tool calculations, content utilities, SEO helpers
+/data: article taxonomy, screening rules, source hierarchy, menus
+/public: icons, generated visuals, social images
+/styles: design tokens and global CSS
+Complete Sitemap and Taxonomy
+Build the following sitemap. The IA must feel like a serious knowledge platform, not a random collection of articles.
+Top Navigation
+Start Here
+The 12 Pillars
+Knowledge Library
+Tools
+Protocols
+Screening Navigator
+Family Health
+Community Medicine
+Academy
+Research Wing
+About
+Core Pages
+/ - Homepage
+/start-here - User onboarding and pathway selector
+/about - What is Orthobiosis?
+/pillars - The 12 Pillars of Right Living
+/library - Full article library
+/tools - Interactive tools hub
+/protocols - Guided right-living protocols
+/screening - Preventive screening navigator
+/family - Family as the unit of prevention
+/students - Medical student and college health
+/workplaces - Workplace wellness and occupational prevention
+/schools - School health promotion
+/community-medicine - Public health and IEC/BCC resource centre
+/academy - Micro-courses and certificates
+/research - Research wing and project templates
+/glossary - Preventive health glossary
+/biomarkers - Biomarker glossary
+/hype-detector - Health misinformation and hype detector
+/seasonal-health - Seasonal right living
+/campaign-kits - Public health campaign kits
+/contact - Contact
+/privacy - Privacy policy
+/terms - Terms
+/medical-disclaimer - Medical disclaimer
+The 12 Pillars
+Food and Nutrition
+Physical Activity and Sedentary Behaviour
+Sleep and Circadian Rhythm
+Mental Wellbeing and Stress Physiology
+Digital Wellbeing and Attention Health
+Tobacco, Alcohol, and Substance Prevention
+Preventive Screening and Early Detection
+Metabolic Health: BP, Diabetes, Lipids, Obesity, Fatty Liver
+Microbiome, Gut Health, and Food Hygiene
+Environmental Health: Air, Water, Heat, Noise, Climate, Microplastics
+Social Health, Relationships, Purpose, and Community
+Healthy Ageing, Functional Capacity, and Healthspan
+Advanced Master Pillars to Add
+The following master pillars must be treated as high-value flagship sections, with deep mechanistic explainers and practical protocols.
+The Second Brain: Microbiome, gut-brain axis, psychobiotics, intestinal permeability, short-chain fatty acids, immune signalling, food hygiene, fermented foods, fibre diversity, and Metchnikoff's historical connection to orthobiosis.
+Cellular Resilience and Longevity: mitochondrial health, mitophagy, autophagy, metabolic flexibility, inflammation, frailty prevention, muscle preservation, telomeres, epigenetic clocks, and cautious discussion of senolytics as an emerging field.
+Built Environment and Community Health: housing, walkability, air quality, water safety, sewage, sanitation, heat, noise, urban design, biophilic homes, ventilation, filtration, and community-level prevention.
+Circadian Biology and Sleep Architecture: light hygiene, chronobiology, sleep pressure, HRV, sleep stages, shift work, student sleep, bedtime digital behaviours, and morning light routines.
+Biomarker Glossary: blood panels, wearable metrics, clinical risk markers, and plain-English interpretation with strict disclaimers.
+Content Goldmine
+The site must be content-rich from launch. No empty sections. No shallow placeholder posts. Every page should provide genuine educational value.
+Article Categories
+Nutrition
+Exercise and Movement
+Sleep
+Stress and Mental Wellbeing
+Digital Health
+NCD Prevention
+Heart Health
+Diabetes Prevention
+Obesity Prevention without Stigma
+Cancer Prevention and Screening
+Tobacco and Alcohol Prevention
+Women’s Health
+Men’s Health
+Child and Adolescent Health
+Elderly Health
+Environmental Health
+Occupational Health
+Infectious Disease Prevention
+Vaccination and Immunization
+Public Health Explainers
+Indian Health Guidance
+Myth-Busting
+7-Day Resets
+30-Day Habit Plans
+Biomarkers and Wearables
+Microbiome and Gut Health
+Healthy Ageing and Longevity Science
+Article Template
+Title
+SEO title
+Meta description
+Category and tags
+Reading time
+Author/reviewer field
+Last reviewed date
+Evidence-level badge
+Medical disclaimer
+TL;DR Executive Summary and Protocol
+Why this matters
+The mechanism explained simply
+Deep Clinical Dive
+What the evidence says
+Practical daily steps
+Low-cost Indian adaptation
+Family adaptation
+Common mistakes
+Myth vs fact
+Who should be careful
+Red flags: when to consult a doctor
+7-day action plan
+Printable checklist
+References and source links
+Related articles
+Cornerstone Article Requirements
+Create cornerstone guides of 1800-3000 words for each master pillar. Short practical checklists can be 600-900 words, but flagship articles must be deep and structured.
+Every cornerstone article must include a public-facing explanation, deep scientific mechanism, public-health relevance, Indian context, clinical caution, and implementation plan.
+Minimum Starter Article Bank
+Generate at least 80 full starter articles across the categories. Include the following mandatory topics.
+Nutrition
+The Orthobiosis Plate: How to Build a Balanced Daily Plate
+Indian Breakfast Choices for Metabolic Health
+Ultra-Processed Foods: How to Identify and Reduce Them
+Salt, Sugar, and Oil: Practical Household Limits
+Protein Needs without Expensive Supplements
+Fibre, Short-Chain Fatty Acids, and Gut Health
+Millets: Useful, but Not Magical
+Food Labels: How to Read Them in 60 Seconds
+Healthy Eating for Shift Workers
+Eating Outside without Destroying Your Health Goals
+Movement
+The Minimum Effective Dose of Movement
+Walking as Preventive Medicine
+Strength Training after 30
+Sedentary Behaviour: The Hidden Risk
+Exercise for Busy Doctors and Professionals
+Physical Activity for Older Adults
+How to Restart after Years of Inactivity
+NEAT: Non-Exercise Activity That Matters
+Stretching, Mobility, and Posture
+Community-Level Physical Activity Promotion
+Sleep and Circadian Health
+Sleep as Preventive Medicine
+Circadian Rhythm and Morning Light
+How Screens Affect Sleep
+Sleep Hygiene That Actually Works
+Shift Work and Sleep Protection
+Sleep Debt and Recovery
+Napping: When It Helps and When It Harms
+Sleep and Metabolic Health
+Sleep in Medical Students
+When Snoring Is Not Normal
+Digital Wellbeing
+Problem Smartphone Use
+Social Media and Attention
+Digital Fasting: A 7-Day Reset
+Gaming and Online-Betting Risk
+Cyberchondria and Health Anxiety
+Healthy Screen Rules for Students
+Sleep-Protective Phone Habits
+Digital Wellbeing for Doctors
+Family Digital Sunset Rule
+Building a Healthier Phone Home Screen
+NCD Prevention
+Blood Pressure: What Every Adult Should Know
+Diabetes Prevention for Indians
+Waist Circumference and Health Risk
+Lipids and Heart Disease Prevention
+Obesity without Stigma
+Fatty Liver Prevention
+Cancer Prevention Basics
+Tobacco Cessation Basics
+Alcohol Risk Reduction
+Air Pollution and NCD Risk
+Public Health and Community Medicine
+Prevention Is Not Personal Willpower Alone
+Health Promotion vs Disease Prevention
+Primordial, Primary, Secondary, Tertiary, and Quaternary Prevention
+Social Determinants of Right Living
+Built Environment and Physical Activity
+School Health and Right Living
+Workplace Wellness That Is Not Tokenistic
+Family as the Unit of Prevention
+Community-Level NCD Prevention
+Why Right Living Needs Systems, Not Just Motivation
+Orthobiosis Protocol System
+Do not stop at articles. Build guided protocols that convert knowledge into action.
+Protocol Template
+Protocol title
+Who it is for
+Who should consult a doctor first
+Expected benefit framed cautiously
+Tools needed
+Daily actions
+Weekly review
+Red flags
+Low-cost adaptation
+Family version
+Doctor/public health note
+Printable checklist
+Progress tracker
+Mandatory Protocols
+7-Day Sleep Reset
+7-Day Digital Reset
+14-Day Salt Reduction Plan
+21-Day Walking Restart Plan
+30-Day Prediabetes Prevention Plan
+30-Day Family Health Reset
+Medical Student Sleep and Stress Protocol
+Office Worker Sedentary Reset
+Elderly Fall Prevention Plan
+Monsoon Infection Prevention Plan
+Heatwave Protection Plan
+Festival Metabolic Recovery Plan
+Tobacco-Free Family Protocol
+Healthy Hostel Living Protocol
+Shift Worker Circadian Protection Protocol
+Low-Cost Protein and Fibre Protocol
+Family Screening Readiness Protocol
+Post-Illness Recovery to Movement Protocol
+Air Pollution Protection Protocol
+Exam Season Orthobiosis Protocol
+Interactive Tools
+A premium preventive health site requires active engagement. Build tools that help users assess, act, and track. Every tool must have disclaimers and must be educational, not diagnostic.
+Signature Tools
+Orthobiosis Index: a 0-100 educational right-living score across 12 pillars.
+Circadian Rhythm Recalibration Tool: asks wake time, sleep time, light exposure, caffeine timing, screen timing, and shift-work status; outputs a practical light, meal, movement, caffeine, and screen schedule.
+Biological Age-Style Risk Reflection Dashboard: clearly labelled as educational and not a validated clinical biological age test; uses lifestyle inputs to show modifiable risk domains, not a medical age claim.
+Personalized Protein-to-Lean-Mass Calculator: educational estimate based on body weight, age, activity, goal, and dietary pattern; includes kidney disease/pregnancy/medical caution.
+Preventive Screening Navigator: age/sex/risk-based educational screening checklist.
+Family Health Planner: creates weekly family health actions, screening reminders, and household changes.
+Digital Wellness Score: evaluates screen time, sleep disruption, compulsive checking, gaming, online betting exposure, and cyberchondria tendencies.
+Sleep Debt Calculator: estimates mismatch between sleep need and actual sleep with non-diagnostic guidance.
+Sedentary Time Risk Estimator: converts sitting hours into practical movement breaks.
+Air Quality Action Guide: educational tool for outdoor activity timing, masks, ventilation, and vulnerable groups.
+Additional Tools
+BMI calculator
+Waist-to-height ratio calculator
+Blood pressure category explainer
+Diabetes risk self-check
+Tobacco dependence quick check
+Alcohol risk self-check
+Habit tracker
+Daily Orthobiosis checklist
+Grocery label decoder
+Ultra-processed food identifier
+Water intake estimator
+Physical activity minutes tracker
+HRV and resting heart rate explainer
+VO2 max glossary card
+Family salt/sugar/oil audit
+Festival health planner
+Monsoon disease prevention checklist
+Heatwave protection checklist
+Medical student burnout risk reflection tool
+Workplace wellness audit
+Orthobiosis Index Scoring
+Create a score from 0-100 based on 12 dimensions: nutrition, movement, sleep, stress, digital behaviour, tobacco/alcohol risk, screening readiness, metabolic awareness, gut/food hygiene, environmental protection, social connection, and purpose/routine.
+0-39: Needs urgent lifestyle attention
+40-59: Foundation stage
+60-74: Improving rhythm
+75-89: Strong right-living pattern
+90-100: Excellent preventive rhythm
+Important: clearly state that this is an educational self-reflection score, not a validated diagnostic tool unless future validation is performed.
+Community Medicine Mode
+Every major article should have optional tabs or expandable sections: For Public, For Doctors, and For Public Health Professionals.
+For Public
+Simple explanation
+What to do today
+What to avoid
+When to consult a doctor
+Family adaptation
+Low-cost adaptation
+For Doctors
+Counselling points
+Risk factors
+Screening logic
+Red flags
+Referral considerations
+Common patient questions
+Medication-neutral lifestyle education
+For Public Health Professionals
+Level of prevention: primordial, primary, secondary, tertiary, quaternary
+Target population
+IEC/BCC message
+Behaviour change model angle
+Community intervention idea
+Field implementation steps
+Monitoring indicators
+ASHA/ANM talk points
+School/workplace/community adaptation
+Family, School, Workplace, and Community Systems
+Family as the Unit of Prevention
+Family Health Captain
+Family Orthobiosis Score
+Family weekly health meeting
+Family screening calendar
+Family salt/sugar/oil audit
+Family digital sunset rule
+Family walking challenge
+Family tobacco-free pledge
+Family emergency health file
+Family festival health plan
+School Health
+Right Living Week kit
+Screen time and sleep lesson
+Healthy lunchbox guide
+Tobacco and vaping prevention module
+Mental wellbeing module
+Physical activity challenge
+Handwashing and infection prevention kit
+Teacher briefing notes
+Parent WhatsApp message library
+Workplace Wellness
+Sedentary work audit
+BP screening awareness day
+Cafeteria salt/sugar/oil nudges
+Shift-worker sleep protection guide
+Meeting hygiene and stress reduction
+Workplace walking routes
+Burnout prevention
+Digital overload policy ideas
+Occupational health and ergonomics
+Public Health Campaign Kits
+World No Tobacco Day
+World Diabetes Day
+World Hypertension Day
+World Mental Health Day
+World Health Day
+Nutrition Week
+Dengue Prevention Month
+Heatwave Preparedness
+Digital Detox Week
+School Health Week
+Each kit must include poster text, WhatsApp messages, five-minute speech, quiz questions, pledge card, checklist, printable handout, and social media captions.
+Seasonal and Low-Cost Indian Right Living
+Seasonal Health Hubs
+Summer: heatwave protection, hydration without sugar drinks, food spoilage prevention, elderly heat-risk guide, outdoor exercise timing.
+Monsoon: dengue prevention, malaria prevention, leptospirosis awareness, safe water, food hygiene, foot care for diabetics.
+Winter: air pollution, respiratory infection prevention, physical activity during cold weather, sunlight and vitamin D awareness, elderly fall prevention.
+Festival season: sweets, alcohol, sleep disruption, travel health, air pollution, post-festival metabolic reset.
+Low-Cost Indian Prevention Guides
+Healthy eating under a realistic daily budget
+Protein without supplements
+Walking plans without gym
+Sleep improvement without devices
+BP prevention at home
+Diabetes prevention using normal Indian foods
+Hostel health plan
+Shift worker health plan
+Family health planning on a budget
+Low-cost elderly nutrition
+Health Hype Detector
+Create a section that critically examines viral health claims and misinformation. This section must be firm but not arrogant. It should teach users how to think, not merely what to believe.
+Detox claims
+Fat burners
+Extreme fasting
+Glucose hacks
+Seed oil panic
+Anti-vaccine claims
+Natural cure claims
+Liver detox products
+Immunity boosters
+Testosterone boosters
+Miracle gut cleanses
+Unnecessary supplement stacks
+Unnecessary full-body scan packages
+Influencer health misinformation
+Each page must explain the claim, why it is popular, what the evidence says, possible harm, safer alternatives, and when to consult a doctor.
+Orthobiosis Academy
+Create micro-courses with lessons, quizzes, checklists, and completion certificates. These should be useful for public users, students, families, schools, and public health professionals.
+Right Living Basics
+Sleep Reset
+Digital Wellbeing
+Metabolic Health
+Family Prevention
+School Health
+Workplace Wellness
+Medical Student Self-Care
+Community Health Volunteer Training
+IEC/BCC for Preventive Health
+Research Wing
+Add a serious academic wing that supports preventive health research, community medicine projects, and digital public health innovation.
+Preventive health evidence maps
+Community medicine thesis ideas
+Survey tools
+IEC templates
+Sample questionnaires
+Consent form templates
+Student research guides
+SR/MA topic bank
+Digital health research ideas
+Health education session formats
+Public health dataset directory
+Behaviour-change research summaries
+Biomarker Glossary
+Create a massive searchable directory translating blood panels and wearable data into plain, actionable English with strict disclaimers. The glossary must avoid panic and must not replace medical interpretation.
+Clinical Biomarkers to Include
+Fasting glucose
+HbA1c
+Fasting insulin
+Lipid profile
+ApoB
+Lp(a)
+Blood pressure
+Waist circumference
+BMI
+Waist-to-height ratio
+hs-CRP
+CBC
+Ferritin
+Vitamin B12
+Vitamin D
+TSH
+ALT/AST
+GGT
+Creatinine and eGFR
+Urine albumin-creatinine ratio
+Uric acid
+Wearable and Performance Metrics
+Resting heart rate
+Heart rate variability
+Sleep duration
+Sleep efficiency
+Respiratory rate
+VO2 max
+Step count
+Active minutes
+Sedentary time
+Recovery score
+Training load
+Body composition estimates
+Biomarker Entry Template
+What it is
+Why it matters
+What affects it
+How it is commonly measured
+What users should not assume
+When to discuss with a doctor
+Lifestyle factors that may influence it
+Related articles
+References
+AI Assistant Rules
+If an AI assistant is added, it must be a preventive-health education assistant only.
+The Assistant Can
+Explain preventive health topics
+Summarize Orthobiosis articles
+Create general habit plans
+Generate family checklists
+Explain screening concepts
+Prepare doctor-visit questions
+Translate health education into simple language
+Help users choose a relevant article or protocol
+The Assistant Must Not
+Diagnose
+Prescribe
+Change medication
+Interpret emergency symptoms as harmless
+Replace a doctor
+Advise stopping medication
+Provide unsafe fasting or exercise advice
+Recommend supplements as treatment
+Give disease-specific plans for pregnancy, kidney disease, liver disease, cancer, severe mental illness, eating disorders, or children without clinician guidance
+Emergency Escalation Language
+For chest pain, stroke symptoms, severe breathlessness, severe allergic reaction, unconsciousness, seizures, suicidal thoughts, severe dehydration, or other urgent symptoms, the assistant must advise urgent medical care/emergency services immediately.
+SEO and Editorial Strategy
+SEO Clusters
+preventive health
+right living
+lifestyle medicine
+healthspan
+healthy ageing
+Indian diet health
+diabetes prevention India
+hypertension prevention
+sleep hygiene
+digital wellbeing
+screen time health
+NCD prevention
+public health education
+family health checklist
+annual health checkup guide
+preventive screening by age
+microbiome and gut health
+circadian rhythm
+biomarker glossary
+Every Article Must Include
+SEO title
+Meta description
+Slug
+Structured headings
+FAQ schema
+Internal links
+Related articles
+Open Graph image
+Canonical URL
+Medical disclaimer
+Reference/source section
+Component Library
+Create reusable components that make the site scalable and premium.
+HeroGradient
+CircadianThemeProvider
+GoldPulseBackground
+ArticleCard
+PillarCard
+ProtocolCard
+RightLivingScoreWidget
+HabitTracker
+ScreeningTimeline
+MythFactCard
+EvidenceLevelBadge
+MedicalDisclaimerBox
+RedFlagBox
+DailyActionBox
+ReferenceList
+AuthorReviewerCard
+RelatedArticles
+NewsletterBlock
+SearchBar
+FilterTabs
+FloatingTableOfContents
+ReadingProgressBar
+PrintDownloadButton
+ShareButton
+GlossaryTooltip
+PublicHealthNote
+IndianContextBox
+FamilyAdaptationBox
+LowCostAdaptationBox
+ProtocolStepCard
+BiomarkerCard
+HypeDetectorCard
+Homepage Requirements
+The homepage should feel unforgettable but not noisy. It must immediately communicate that Orthobiosis is premium, scientific, practical, and different.
+Hero Section
+Headline: Orthobiosis: The Science of Right Living
+Subheadline: A preventive health platform that turns nutrition, movement, sleep, digital behaviour, mental wellbeing, screening, environment, and family routines into practical daily action.
+CTA 1: Start Your Right Living Check
+CTA 2: Explore the Knowledge Library
+CTA 3: Build Your 7-Day Reset
+Animated visual: golden circadian ring, subtle pulse line, glass cards, life-system icons, and calm navy/amber gradients.
+Homepage Sections
+What is Orthobiosis?
+The 12 Pillars of Right Living
+Your Daily Orthobiosis Index
+Featured Preventive Health Guides
+Life-Stage Health
+Indian Preventive Health Corner
+Community Medicine Lens
+The Second Brain Spotlight
+Circadian Biology Spotlight
+Biomarker Glossary Preview
+Health Hype Detector
+Popular Tools
+Orthobiosis Protocols
+Family Health Planner
+Seasonal Right Living
+Newsletter: One Right-Living Action Every Week
+Source Hierarchy
+Use reliable source hierarchy. Prefer official guidelines, high-quality reviews, and recognized public health institutions. Do not fabricate citations.
+WHO, MoHFW, ICMR, ICMR-NIN, FSSAI, NHS, CDC, NIH, NICE, USPSTF, ADA, AHA, ESC, WCRF, Cochrane, Lancet, BMJ, NEJM, JAMA, Nature, Science, and peer-reviewed systematic reviews.
+For India-specific nutrition, screening, NCD, and public health context, prioritize ICMR-NIN, MoHFW, National Health Mission, FSSAI, and Indian public health programme documents.
+For emerging longevity topics, distinguish human clinical evidence from animal, mechanistic, or hypothesis-generating evidence.
+For microbiome content, avoid overclaiming psychobiotics, probiotics, personalized microbiome testing, and gut-healing claims unless supported by high-quality evidence.
+For wearables and biomarkers, clarify limitations and advise clinician interpretation for abnormal or concerning readings.
+Required First Output from the AI Builder
+In the first complete response/build output, produce the following all at once:
+Complete sitemap and taxonomy for Orthobiosis.com.
+UX/UI design system specifications including colour hexes, typography, layout rules, circadian/biophilic UI, haptic minimalism, and article design.
+Technical architecture and component library.
+Full content matrix with master pillars, subtopics, cornerstone articles, article categories, protocols, and tools.
+Interactive tool specifications for at least 10 tools, including Orthobiosis Index, Circadian Rhythm Recalibration Tool, Biological Age-Style Risk Reflection Dashboard, and Personalized Protein-to-Lean-Mass Calculator.
+First full cornerstone article of minimum 1500 words for The Second Brain pillar, formatted in markdown using the progressive disclosure model.
+Safety, disclaimer, source hierarchy, and medical review framework.
+Implementation-ready page/component plan or actual code, depending on the environment.
+First Cornerstone Article Required
+Write the first full cornerstone article in markdown:
+Title: The Second Brain: How the Gut, Microbiome, and Daily Living Shape Preventive Health
+Minimum length: 1500 words
+Required structure:
+TL;DR Executive Summary and Protocol
+Why the gut matters in Orthobiosis
+Metchnikoff and the historical connection to right living
+The gut barrier explained simply
+Microbiome diversity and what it does not mean
+Fibre, fermentation, and short-chain fatty acids
+Gut-brain axis and mood/stress signalling
+Psychobiotics: promising but not magic
+Food hygiene and infection prevention
+Indian diet context
+7-day Second Brain protocol
+Who should be careful
+Red flags and when to consult a doctor
+Myth vs fact
+References/source section
+Related Orthobiosis articles
+Final Quality Bar
+The final product should feel like the definitive premium preventive-health right-living platform: beautiful enough to impress, deep enough to educate, safe enough for public use, structured enough to grow, and grounded enough to be respected by doctors and public health professionals.
+Do not make Orthobiosis look like generic wellness content. Make it clinically calm, scientifically serious, publicly useful, and practically actionable.
+MASTER PROMPT END
+Appendix: Extended Article and Protocol Bank
+Use these additional topic ideas to expand Orthobiosis into a true goldmine.
+Second Brain Deep-Dive Articles
+Gut Barrier 101: What Intestinal Permeability Means and What It Does Not Mean
+Short-Chain Fatty Acids: The Quiet Metabolic Signals from Fibre
+Fermented Foods in Indian Diets: Benefits, Limits, and Food Safety
+Psychobiotics: What the Gut-Brain Axis Can and Cannot Promise
+Antibiotics, Microbiome Recovery, and Sensible Food Habits
+Constipation as a Lifestyle Signal: Fibre, Fluids, Movement, and Red Flags
+Food Poisoning Prevention at Home
+IBS-Friendly Lifestyle Basics with Doctor Referral Guidance
+Cellular Resilience Articles
+Mitochondria without Hype: Energy, Movement, and Metabolic Health
+Autophagy Explained Carefully: What Fasting Claims Get Wrong
+Muscle as Longevity Tissue: Strength, Protein, and Ageing
+Inflammation: Acute Protection vs Chronic Risk
+Metabolic Flexibility: Why the Body Should Handle Both Carbs and Fats
+Frailty Prevention after 50
+Telomeres and Epigenetic Clocks: Interesting, but Not Everyday Medical Targets
+Senolytics: Why This Field Requires Caution
+Built Environment Articles
+Walkable Neighbourhoods as Preventive Medicine
+Safe Water and Sewage: The Forgotten Foundations of Right Living
+Indoor Air Quality: Ventilation, Filtration, and Cooking Smoke
+Air Pollution and Heart-Lung Risk
+Heatwaves and Urban Health
+Noise Pollution and Sleep
+Microplastics: What Is Known, What Is Unknown, and Practical Precautions
+Biophilic Home Design for Stress and Sleep
+Biomarker Explainers
+ApoB vs LDL: What Users Should Ask Their Doctor
+Fasting Insulin: Why It Is Discussed and Why It Is Not Always Routine
+HbA1c: A Three-Month Window into Glucose Exposure
+HRV: Useful Trend or Overinterpreted Number?
+VO2 Max: Cardiorespiratory Fitness in Plain English
+UACR and Kidney Risk in Diabetes and Hypertension
+Liver Enzymes and Fatty Liver Risk
+Ferritin, B12, and Vitamin D: When Numbers Need Context
+Right Living Downloadables
+One-page family health file template
+Monthly family screening calendar
+Weekly meal rhythm planner
+Seven-day sleep reset checklist
+Digital sunset contract
+BP measurement log
+Walking restart tracker
+Salt/sugar/oil household audit
+Doctor visit preparation sheet
+Community health education session template

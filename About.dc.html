@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#061A33;}
+  ::selection{background:rgba(200,162,74,.3);}
+  a{text-decoration:none;}
+  @media (max-width:820px){
+    [style*="grid-template-columns"]{grid-template-columns:1fr !important;}
+    [style*="display: grid"]{gap:14px !important;}
+    h1{font-size:clamp(28px,7.6vw,42px) !important;line-height:1.1 !important;}
+    h2{font-size:clamp(23px,5.6vw,32px) !important;line-height:1.16 !important;}
+    section{padding-left:18px !important;padding-right:18px !important;}
+    aside{display:none !important;}
+    header nav{flex-wrap:wrap !important;gap:10px !important;padding:10px 14px !important;}
+    header nav > div[style*="flex: 1"]{order:3 !important;flex-basis:100% !important;min-width:100% !important;overflow-x:auto !important;gap:18px !important;margin-left:0 !important;}
+    header nav > div[style*="flex: 1"] > a{white-space:nowrap !important;}
+    [style*="padding: 48px"],[style*="padding: 44px"],[style*="padding: 52px"],[style*="padding: 46px"],[style*="padding: 56px"],[style*="padding: 30px 32px"]{padding:24px !important;}
+  }
+</style>
+</helmet>
+
+<div style="font-family:'IBM Plex Sans',system-ui,sans-serif;background:#FFFFFF;color:#0F172A;overflow-x:hidden;">
+  <div style="background:#04101E;color:#9FB3C8;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 20px;">Educational preventive-health information &nbsp;·&nbsp; Not a medical consultation &nbsp;·&nbsp; Always consult a qualified clinician</div>
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(6,26,51,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,162,74,.18);">
+    <nav style="max-width:1280px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px;">
+      <a href="Orthobiosis Home.dc.html" style="display:flex;align-items:center;gap:11px;flex:none;">
+        <img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:34px;height:34px;border-radius:9px;object-fit:cover;display:block;flex:none;" />
+        <span style="font-family:'Literata',serif;font-weight:600;font-size:19px;color:#fff;">Orthobiosis</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:24px;margin-left:8px;flex:1;">
+        <a href="Start Here.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Start Here</a>
+        <a href="The 12 Pillars.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">The 12 Pillars</a>
+        <a href="Knowledge Library.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Library</a>
+        <a href="Tools.dc.html" style="color:#CDDAE8;font-size:14.5px;font-weight:500;">Tools</a>
+        <a href="About.dc.html" style="color:var(--accent-soft,#E3C878);font-size:14.5px;font-weight:600;">About</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:4px;flex:none;">
+        <sc-for list="{{ clockModes }}" as="m" hint-placeholder-count="4"><button onClick="{{ m.onClick }}" title="{{ m.title }}" style="{{ m.style }}">{{ m.glyph }}</button></sc-for>
+      </div>
+      <a href="Orthobiosis Index.dc.html" style="flex:none;background:var(--accent,#C8A24A);color:#04101E;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;">Right Living Check</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section style="background:linear-gradient(160deg,var(--hero-a,#0c2a52),var(--hero-b,#061A33) 60%,#04101E);color:#fff;padding:80px 28px 70px;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 84% 28%,var(--glow,rgba(200,162,74,.18)),transparent 70%);"></div>
+    <div style="position:relative;max-width:880px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft,#E3C878);margin-bottom:20px;">About Orthobiosis</div>
+      <h1 style="font-family:'Literata',serif;font-weight:600;font-size:54px;line-height:1.08;letter-spacing:-.015em;margin:0 0 22px;text-wrap:balance;">A preventive-health platform built on respect for your intelligence.</h1>
+      <p style="font-size:18.5px;line-height:1.6;color:#B8C7D9;max-width:680px;font-weight:300;margin:0;">Orthobiosis means <em style="color:var(--accent,#C8A24A);font-style:italic;">right living</em>. We turn nutrition, movement, sleep, mind, environment, screening and family routines into practical daily action — separating established guidance from emerging science, and never trading in fear or hype.</p>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section style="background:#fff;padding:84px 28px;">
+    <div style="max-width:960px;margin:0 auto;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;">
+        <div style="background:#EAF2F8;border:1px solid #DCE7F0;border-radius:18px;padding:32px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;color:#1D4E89;margin-bottom:14px;">OUR MISSION</div>
+          <p style="font-size:17px;line-height:1.65;color:#33475F;margin:0;">Most health advice tells people what to avoid. Orthobiosis shows people how to live — one evidence-informed, realistic action at a time, within their real social and economic context.</p>
+        </div>
+        <div style="background:#061A33;border-radius:18px;padding:32px;color:#fff;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--accent,#C8A24A);margin-bottom:14px;">WHAT WE ARE NOT</div>
+          <p style="font-size:17px;line-height:1.65;color:#C6D4E2;margin:0;">Not a wellness blog, not supplement marketing, not a source of miracle claims or unnecessary testing culture. We never claim that lifestyle alone cures disease, and we always say when to see a doctor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section style="background:#F4F8FB;padding:84px 28px;">
+    <div style="max-width:1040px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#C8A24A;margin-bottom:28px;text-align:center;">About Me</div>
+      <div style="display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start;">
+        <div>
+          <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="founder-photo" shape="rounded" radius="20" placeholder="Drop your photo here" style="width:100%;height:340px;display:block;border:1px solid #DCE7F0;box-shadow:0 18px 44px -30px rgba(6,26,51,.4);" hint-size="100%,340px"></x-import>
+          <div style="margin-top:16px;background:#fff;border:1px solid #E4ECF3;border-radius:14px;padding:18px;">
+            <div style="font-family:'Literata',serif;font-size:18px;font-weight:600;color:#0F172A;">Dr. Jaideep Rao M.</div>
+            <div style="font-size:13.5px;color:#C8A24A;font-weight:600;margin-top:4px;letter-spacing:.01em;">MBBS, MD (Community Medicine)</div>
+            <div style="font-size:13px;color:#64748B;margin-top:4px;line-height:1.5;">Founder, Orthobiosis · Senior Resident, Government Medical College, Maheshwaram, Hyderabad</div>
+            <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+              <span style="font-size:12px;color:#1D4E89;background:#EAF2F8;padding:5px 11px;border-radius:999px;">Public health</span>
+              <span style="font-size:12px;color:#15803D;background:#E6F6EE;padding:5px 11px;border-radius:999px;">Lifestyle medicine</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2 style="font-family:'Literata',serif;font-weight:600;font-size:30px;line-height:1.18;color:#0F172A;margin:0 0 18px;letter-spacing:-.01em;">Why I built Orthobiosis</h2>
+          <p style="font-size:17.5px;line-height:1.75;color:#2A3A4F;margin:0 0 18px;">I kept seeing the same gap. In clinics and in the community, most of what shapes long-term health happens long before anyone reaches a doctor — in how we eat, move, sleep, manage stress, and live within our environment. Yet good, honest, non-commercial guidance on <em>right living</em> was scattered, oversimplified, or buried under wellness hype.</p>
+          <p style="font-size:17.5px;line-height:1.75;color:#2A3A4F;margin:0 0 18px;">Orthobiosis is my attempt to fix that: a calm, serious, evidence-informed home for preventive health that speaks to people's intelligence. It explains the mechanism, separates what is established from what is emerging, respects real budgets and households, and always points to a clinician when that is the right step. It is built for individuals, for families, for students and health workers, and for the public-health professionals who carry prevention to the community.</p>
+          <p style="font-size:17.5px;line-height:1.75;color:#2A3A4F;margin:0 0 24px;">My promise is simple — no fear, no fluff, no miracle claims. Just the why, the mechanism, and one realistic action you can take today.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="Start Here.dc.html" style="background:#061A33;color:#fff;font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:11px;">Find your pathway →</a>
+            <a href="The 12 Pillars.dc.html" style="background:#fff;border:1px solid #D5E0EA;color:#475569;font-weight:500;font-size:14.5px;padding:13px 22px;border-radius:11px;">Explore the 12 pillars</a>
+          </div>
+          <div style="margin-top:20px;font-size:12.5px;color:#94A3B8;line-height:1.5;font-family:'IBM Plex Mono',monospace;">↑ Drop your photo into the slot to complete your profile.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPLES -->
+  <section style="background:#fff;padding:84px 28px;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:48px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#C8A24A;margin-bottom:14px;">How we work</div>
+        <h2 style="font-family:'Literata',serif;font-weight:500;font-size:38px;line-height:1.12;margin:0;color:#0F172A;">The principles behind every page</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;">
+        <sc-for list="{{ principles }}" as="p" hint-placeholder-count="6">
+          <div style="background:#F8FAFC;border:1px solid #E8EEF4;border-radius:18px;padding:28px;">
+            <span style="font-size:26px;display:block;margin-bottom:14px;">{{ p.icon }}</span>
+            <div style="font-family:'Literata',serif;font-size:20px;font-weight:600;color:#0F172A;margin-bottom:9px;">{{ p.title }}</div>
+            <div style="font-size:14.5px;line-height:1.6;color:#52617A;">{{ p.body }}</div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL STANDARDS -->
+  <section style="background:#04101E;color:#fff;padding:84px 28px;">
+    <div style="max-width:960px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent,#C8A24A);margin-bottom:16px;">Editorial standards &amp; source hierarchy</div>
+      <h2 style="font-family:'Literata',serif;font-weight:500;font-size:34px;line-height:1.15;margin:0 0 20px;">Where our guidance comes from</h2>
+      <p style="font-size:17px;line-height:1.7;color:#9FB3C8;margin:0 0 30px;max-width:720px;">Every medical guide is written to carry references, a last-reviewed date, an evidence-level badge, a medical disclaimer and a red-flag box. We prefer official guidelines, high-quality reviews and recognised public-health institutions — and we never fabricate citations.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;">
+        <sc-for list="{{ sources }}" as="s" hint-placeholder-count="10"><span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#C6D4E2;font-size:13.5px;font-weight:500;padding:8px 15px;border-radius:999px;">{{ s }}</span></sc-for>
+      </div>
+      <p style="font-size:14px;line-height:1.65;color:#6E839A;margin:0;max-width:720px;">For India-specific nutrition, screening and NCD context we prioritise ICMR-NIN, MoHFW, the National Health Mission and FSSAI. For emerging longevity topics we clearly distinguish human clinical evidence from animal, mechanistic or hypothesis-generating evidence. This is a demonstration build — in production, each claim links to a specific citation.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:#EAF2F8;padding:80px 28px;">
+    <div style="max-width:900px;margin:0 auto;background:linear-gradient(155deg,#0c2a52,#061A33);border-radius:26px;padding:52px 48px;text-align:center;color:#fff;">
+      <h2 style="font-family:'Literata',serif;font-weight:600;font-size:34px;line-height:1.15;margin:0 0 14px;">Start where it matters most for you.</h2>
+      <p style="font-size:16.5px;color:#9FB3C8;margin:0 auto 28px;max-width:560px;line-height:1.6;">Take the Orthobiosis Index to see your right-living rhythm across all twelve pillars — then follow the guides and protocols behind your weakest domains.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+        <a href="Orthobiosis Index.dc.html" style="background:var(--accent,#C8A24A);color:#04101E;font-weight:600;font-size:15.5px;padding:15px 28px;border-radius:12px;">Take your Right Living check →</a>
+        <a href="Knowledge Library.dc.html" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;font-weight:500;font-size:15.5px;padding:15px 28px;border-radius:12px;">Browse the Library</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#04101E;color:#9FB3C8;padding:56px 28px;text-align:center;">
+    <div style="max-width:760px;margin:0 auto;">
+      <div style="display:flex;align-items:center;justify-content:center;gap:11px;margin-bottom:18px;"><img src="assets/orthobiosis-icon.png" alt="Orthobiosis logo" style="width:30px;height:30px;border-radius:8px;object-fit:cover;display:block;" /><span style="font-family:'Literata',serif;font-weight:600;font-size:18px;color:#fff;">Orthobiosis</span></div>
+      <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:22px;font-size:14px;"><a href="Orthobiosis Home.dc.html" style="color:#9FB3C8;">Home</a><a href="The 12 Pillars.dc.html" style="color:#9FB3C8;">Pillars</a><a href="Knowledge Library.dc.html" style="color:#9FB3C8;">Library</a><a href="Tools.dc.html" style="color:#9FB3C8;">Tools</a><a href="Protocols.dc.html" style="color:#9FB3C8;">Protocols</a><a href="Screening Navigator.dc.html" style="color:#9FB3C8;">Screening</a></div>
+      <div style="font-size:12.5px;color:#5E748C;line-height:1.6;">Educational preventive-health information, not a substitute for professional medical advice, diagnosis or treatment. © 2026 Orthobiosis.com</div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state={theme:'morning'};
+  themes={morning:{'--hero-a':'#0c2a52','--hero-b':'#061A33','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(110,200,180,.16)'},afternoon:{'--hero-a':'#08213f','--hero-b':'#04101E','--accent':'#C8A24A','--accent-soft':'#E3C878','--glow':'rgba(200,162,74,.20)'},evening:{'--hero-a':'#0a1626','--hero-b':'#04101E','--accent':'#F2B84B','--accent-soft':'#F6CE7E','--glow':'rgba(242,184,75,.22)'},night:{'--hero-a':'#050d18','--hero-b':'#020A14','--accent':'#F2B84B','--accent-soft':'#E8B968','--glow':'rgba(242,184,75,.14)'}};
+  clockGlyphs={morning:'☀',afternoon:'◐',evening:'☾',night:'★'};
+  clockTitles={morning:'Morning mode',afternoon:'Afternoon mode',evening:'Evening mode',night:'Night mode'};
+  principles=[
+    {icon:'🔬',title:'Explain the mechanism',body:'Not just “eat fibre” — how and why, in careful plain language, so you understand the reason behind every action.'},
+    {icon:'⚖️',title:'Separate signal from hype',body:'Established guidance is clearly distinguished from emerging science. No miracle claims, no fear-based messaging.'},
+    {icon:'🪙',title:'Respect real life',body:'Every guide offers low-cost and family adaptations, because health choices happen within real budgets and households.'},
+    {icon:'🩺',title:'Know our limits',body:'We never diagnose or prescribe, and we always tell you when a symptom or reading needs a qualified clinician.'},
+    {icon:'🌍',title:'Think in systems',body:'Right living is not willpower alone. We hold a community-medicine lens: families, schools, workplaces and policy.'},
+    {icon:'📚',title:'Cite reliable sources',body:'We prefer official guidelines and high-quality reviews, prioritise Indian public-health bodies, and never fabricate citations.'}
+  ];
+  sources=['WHO','ICMR-NIN','MoHFW','FSSAI','NHS','CDC','USPSTF','NICE','Cochrane','The Lancet','BMJ','NEJM','JAMA'];
+  componentDidMount(){let t=null;try{t=localStorage.getItem('ortho-theme');}catch(e){}{const h=new Date().getHours();t=h<11?'morning':h<16?'afternoon':h<20?'evening':'night';}this.applyTheme(t);}
+  applyTheme(t){const v=this.themes[t];if(!v)return;const r=document.documentElement;Object.entries(v).forEach(([k,val])=>r.style.setProperty(k,val));try{localStorage.setItem('ortho-theme',t);}catch(e){}this.setState({theme:t});}
+  renderVals(){
+    const theme=this.state.theme;
+    const clockModes=['morning','afternoon','evening','night'].map(k=>({glyph:this.clockGlyphs[k],title:this.clockTitles[k],onClick:()=>this.applyTheme(k),style:`border:none;cursor:pointer;width:30px;height:30px;border-radius:999px;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:inherit;transition:.2s;`+(theme===k?`background:var(--accent,#C8A24A);color:#04101E;`:`background:transparent;color:#9FB3C8;`)}));
+    return { clockModes, principles:this.principles, sources:this.sources };
+  }
+}
+</script>
+</body>
+</html>
