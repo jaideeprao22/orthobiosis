@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#061A33">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Orthobiosis.com — Right Living</title>
@@ -18,5 +22,7 @@
     <img src="assets/orthobiosis-icon.png" alt="Orthobiosis">
     <p>Loading Orthobiosis… <a href="./Orthobiosis%20Home.dc.html">Enter the site</a></p>
   </div>
+
+  <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})});}</script>
 </body>
 </html>
